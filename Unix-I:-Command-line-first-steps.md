@@ -233,7 +233,7 @@ Now you should not get any error!. Nothing is happening though, since our file i
 
 
 ***
-### Next: [Unix II: Some basic commands](https://github.com/bcfgothenburg/H20/wiki/Unix-II:-Some-basic-commands) 
+### Next: [Unix II: Some basic commands](https://github.com/bcfgothenburg/HT20/wiki/Unix-II:-Some-basic-commands) 
 ### Home: [Unix with applications to next generation sequencing data](https://github.com/bcfgothenburg/HT20/wiki/Unix-with-applications-to-next-generation-sequencing-data) 
 ***
 
