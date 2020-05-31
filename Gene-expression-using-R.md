@@ -3,7 +3,7 @@ _Course: HT20 Gene expression analysis using R (SC00034)_
 
 Some exercises for the course:
 
-  * [qPCR]
+  * qPCR
      * [Getting started](https://github.com/bcfgothenburg/HT20/wiki/GEx-qPCR-I:-Getting-Started)  
      * [Relative quantification](https://github.com/bcfgothenburg/HT20/wiki/GEx-qPCR-II:-Relative-quantification)  
      * [PCR efficiency](https://github.com/bcfgothenburg/HT20/wiki/GEx-qPCR-III:-PCR-efficiency)  
@@ -11,7 +11,7 @@ Some exercises for the course:
      * [Standard curve & not 100% efficiency](https://github.com/bcfgothenburg/HT20/wiki/GEx-qPCR-V:-Standard-curve-quantification)  
      * [Statistical significance](https://github.com/bcfgothenburg/HT20/wiki/Exercise-5.-Statistical-significance)  
 
-  * [Microarrays]
+  * Microarrays
      * [Instructions](https://github.com/bcfgothenburg/HT20/wiki/GEx-MA-I:-Instructions) 
      * [Install and load packages](https://github.com/bcfgothenburg/HT20/wiki/GEx-MA-II:-Install-and-load-packages) 
      * [Read data](https://github.com/bcfgothenburg/HT20/wiki/GEx-MA-III:-Read-data) 
@@ -22,7 +22,7 @@ Some exercises for the course:
      * [If you have time I](https://github.com/bcfgothenburg/HT20/wiki/R-MA-VIII:-If-you-have-time-I) 
      * [If you have time II](https://github.com/bcfgothenburg/HT20/wiki/R-MA-VIII:-If-you-have-time-II) 
 
-  * [RNAseq]
+  * RNAseq
     * [Instructions](https://github.com/bcfgothenburg/HT20/wiki/GExp-RNAseq-I:-Instructions) 
     * [RNAseq pre-processing](https://github.com/bcfgothenburg/HT20/wiki/GExp-RNAseq-II:-RNAseq-pre-processing) 
     * [Install and load packages](https://github.com/bcfgothenburg/HT20/wiki/GExp-RNAseq-III-:Install-and-load-packages) 
@@ -32,7 +32,7 @@ Some exercises for the course:
     * [Results](https://github.com/bcfgothenburg/HT20/wiki/GExp-RNAseq-VII:-Results) 
     * [Annotation](https://github.com/bcfgothenburg/HT20/wiki/GExp-RNAseq-VIII:-Annotation) 
 
-  * [scRNAseq]
+  * scRNAseq
     * [Install and load packages](https://github.com/bcfgothenburg/HT20/wiki/GExp-scRNAseq-I:-Install-and-load-packages)
     * [Load dataset](https://github.com/bcfgothenburg/HT20/wiki/GExp-scRNAseq-II:-Load-dataset)
     * [Quality control and filtering](https://github.com/bcfgothenburg/HT20/wiki/GExp-scRNAseq-III:-QC---quality-control-and-filtering)
