@@ -10,7 +10,7 @@ When using the `ct3` dataset we saw that the slope and intercept deviated from t
 3.	**Does the result differ from Exercise 1? If so how?**
 
 ***
-### Next: [Statistical significance](https://github.com/bcfgothenburg/HT20/wiki/Exercise-5.-Statistical-significance) 
+### Next: [Statistical significance](https://github.com/bcfgothenburg/HT20/wiki/GEx-qPCR-VI:-Statistical-significance) 
 ### Previous: [PCR efficiency visually](https://github.com/bcfgothenburg/HT20/wiki/GEx-qPCR-IV:-PCR-efficiency-visually)  
 ### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT20/wiki/Gene-expression-using-R)
 
