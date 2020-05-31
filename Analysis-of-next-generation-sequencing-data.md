@@ -1,4 +1,4 @@
-### Course: Analysis of next generation sequencing data (SC00024)
+_Course: Analysis of next generation sequencing data (SC00024)_
 <hr>
 
 
