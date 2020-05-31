@@ -12,3 +12,8 @@ Good Luck\!
 
 ### Next: [Relative quantification](https://github.com/bcfgothenburg/HT20/wiki/GEx-qPCR-II:-Relative-quantification) 
 ### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT20/wiki/Gene-expression-using-R)
+
+
+***
+_Developed by Björn Andersson, 2019._
+
