@@ -18,7 +18,7 @@ Well done everyone! Now you have a good understanding about what information you
 
 ***
 ### Home: [Gene expression using R](https://github.com/bcfgothenburg/HT20/wiki/Gene-expression-using-R)
-### Previous: [Clustering](https://github.com/bcfgothenburg/HT20/wiki/scRNAseq-VII:-Clustering)
+### Previous: [Clustering](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-VII:-Clustering)
 
 ***
 _Developed by Vanja Börjesson, 2019._
