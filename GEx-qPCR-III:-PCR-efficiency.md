@@ -22,3 +22,7 @@ First calculate it using the built in function and after that manually using the
 ### Next: [PCR efficiency visually](https://github.com/bcfgothenburg/HT20/wiki/GEx-qPCR-IV:-PCR-efficiency-visually) 
 ### Previous: [Relative quantification](https://github.com/bcfgothenburg/HT20/wiki/GEx-qPCR-II:-Relative-quantification)  
 ### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT20/wiki/Gene-expression-using-R)
+
+
+***
+_Developed by Björn Andersson, 2019._
