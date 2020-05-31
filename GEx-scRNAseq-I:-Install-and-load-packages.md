@@ -14,7 +14,7 @@ There are many software packages for analyzing single cell RNA data; Monocle, Sc
 3. Check that you have the correct version of Seurat, should be 3.something. To do this you can run `sessionInfo()`
 
 ***
-### Next: [Load dataset](https://github.com/bcfgothenburg/HT19/wiki/GEx-scRNAseq-II:-Load-dataset)   
+### Next: [Load dataset](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-II:-Load-dataset)   
 ### Home: [Gene expression using R](https://github.com/bcfgothenburg/HT20/wiki/Gene-expression-using-R)
 
 ***
