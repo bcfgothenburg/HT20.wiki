@@ -12,7 +12,7 @@ Good Luck!
 
 ***
 ### Next: [RNAseq pre-processing](https://github.com/bcfgothenburg/HT20/wiki/Gex-RNAseq-II:-RNAseq-pre-processing) 
-### Home: [Gene expression analysis using R (F19H0049)](https://github.com/bcfgothenburg/HT20/wiki/R-programming-applied-to-genomic-data)
+### Home: [Gene expression analysis using R (SC00034)](https://github.com/bcfgothenburg/HT20/wiki/R-programming-applied-to-genomic-data)
 
 
 ***
