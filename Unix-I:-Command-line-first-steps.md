@@ -14,14 +14,6 @@ Now let's practice some commands.
 
 Change your password using ``passwd``. Follow the instructions on the screen.
 
-## Graphical interfaces
-
-It is possible to run programs with graphical interfaces on the server, if you used the ``-X`` option while connecting to the server. Try the following to get the graphical interface of a clock:
-
-    xclock
-
-Close clock. At the prompt type ``Ctrl + C`` to terminate the ``clock`` program. 
-
 ## Manual pages
 Try the ``man`` command with the ``ls`` command as input. 
 
@@ -30,6 +22,14 @@ Try the ``man`` command with the ``ls`` command as input.
 >**Q. Which flag would you use to colorize the output?**
 
 To exit press ``q``.
+
+## Graphical interfaces
+
+It is possible to run programs with graphical interfaces on the server, if you used the ``-X`` option while connecting to the server. Try the following to get the graphical interface of a clock:
+
+    xclock
+
+Close the clock. At the prompt type ``Ctrl + C`` to terminate the ``clock`` program. 
 
 There is a wide range of text editors. Those with an graphical user interface and those with a command line interface. Here we will try ``gedit`` for it's simplicity, type:
 
@@ -54,7 +54,7 @@ Create a subdirectory in your home directory, type:
      mkdir unix
      ls
 
->**Q. What are the permissions of the ``unix`` directory? Hint: use ``ls -l``**
+>**Q. What are the permissions of the ``unix`` directory? _Hint: use ``ls -l``_**
 
 ## Changing to a different directory
 
@@ -62,7 +62,7 @@ To change to the directory you have just made, type:
 
      cd unix
 
-Check the content of the directory, it should be empty.
+Check the content of the directory, it should be empty. _Hint: use ``ls``_
 
 Now, create another directory within the ``unix`` directory called ``backups``. Check the content of the directory with ``ls -a``. You should see two special directories called the current directory (.) and the parent directory (..). 
 
@@ -76,7 +76,7 @@ If you now, type:
 
     cd ..
 
-this will take you one directory up in the hierarchy. So you will be back to your home directory. NOTE: typing ``cd`` with no argument always returns you to your home directory. Useful when you are lost in the system!
+this will take you one directory up in the hierarchy. So you will be back to your home directory. Check with ``ls``. NOTE: typing ``cd`` with no argument always returns you to your home directory. Useful when you are lost in the system!
 
 ## Pathnames
 
