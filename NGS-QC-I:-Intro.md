@@ -1,4 +1,4 @@
-_Course: HT20 Analysis-of-next-generation-sequencing-data (SC00204)_
+_Course: HT20 Analysis of next generation sequencing data (SC00204)_
 <hr>
 
 **The purpose of this exercise is to introduce you to common tools to 
