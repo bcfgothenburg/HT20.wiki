@@ -57,7 +57,7 @@ It is common to share this lists among your peers. So let's practice to pack and
 ```
 tar -cvzf SNP_pass_homozygous.tar.gz *pass.homozygous.vcf 
 ```
->**Q5. How big is the tarball?**
+>**Q5. What does _-cvzf_ mean? How many times was the file compressed?**
 
 Keep working with ``S1.vcf``. A common next step is to annotate our candidate SNPs to give priority to those
 SNPs in coding regions, especially those which nucleotide changes make an  impact the aminoacid
