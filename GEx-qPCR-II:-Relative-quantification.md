@@ -36,3 +36,7 @@ In this exercise we are going to analyze expression of a target gene c-myc, norm
 ### Next: [PCR efficiency](https://github.com/bcfgothenburg/HT20/wiki/GEx-qPCR-III:-PCR-efficiency) 
 ### Previous: [Getting Started](https://github.com/bcfgothenburg/HT20/wiki/GEx-qPCR-I:-Getting-Started)  
 ### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT20/wiki/Gene-expression-using-R)
+
+
+***
+_Developed by Björn Andersson, 2019._
