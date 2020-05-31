@@ -19,7 +19,7 @@ You could now save your annotated data!
 
 
 ***
-### Home: [Gene expression analysis using R](https://github.com/bcfgothenburg/HT20/wiki/R-programming-applied-to-genomic-data)
+### Home: [Gene expression analysis using R](https://github.com/bcfgothenburg/HT20/wiki/Gene-expression-using-R)
 ### Previous: [R RNAseq VII: Results](https://github.com/bcfgothenburg/HT20/wiki/GEx-RNAseq-VII:-Results) 
 
 
