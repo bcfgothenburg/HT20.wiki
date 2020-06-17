@@ -21,7 +21,7 @@ You could now save your annotated data!
 
 Sometimes there are issues with the serverconnection for biomaRt. In that case you can perform the annotation using the package ``AnnotationDbi`` instead, read more on how to use the tool [here](https://www.bioconductor.org/packages/release/bioc/vignettes/AnnotationDbi/inst/doc/IntroToAnnotationPackages.pdf)
 
-To annotate your data you need to use the function ``mapIds()`` within ``AnnotationDbi``. 
+To annotate your data you need to use the function ``mapIds()`` within ``AnnotationDbi``. The keys are your genes, the column is ``SYMBOL`` and the keytype is ``ENSEMBL``. 
 
 
 ***
