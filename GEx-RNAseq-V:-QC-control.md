@@ -52,6 +52,8 @@ annotation_colors <- list(
 
 6. Now plot again your distance matrix, but now add the ``annotation_col`` and ``annotation_colors`` arguments
 
+**Q2. What do you conclude from the clustering, can the PCA and the heatmap in the same way? Are there any sample outliers?**
+
 
 _OPTIONAL_
 
