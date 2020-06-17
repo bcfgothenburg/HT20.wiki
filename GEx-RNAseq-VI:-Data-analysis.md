@@ -20,19 +20,13 @@ Again, you can prettify your histogram by using extra arguments. Add some color,
 <img src="https://github.com/bcfgothenburg/HT18/blob/master/histogram.JPG" width="50%" align="middle">
 <br><br>
 
->Q. What does the histogram tell you?
-
 4. Create a MA-plot with the ``plotMA()`` function from DESeq. 
 
 Every point in the graph is a gene. Genes that have a padj < 0.1 (default significance level threshold) will be seen in red. If you see any triangles in the plot, then those genes are outside the limits of the graph. Adjust the y-axis limit so you are able to see all the plotted points. 
 
->Q. What are the highest and lowest fold changes (approx from the graph) found in our dataset?
-
 There are genes that have very low counts across all the samples, these can't be tested for DE so they end up with an NA p-adj. Let's remove them.
 
 5. Use the ``is.na()`` function on the ``padj`` column of the results object. This will test if the ``padj`` is NA.
-
->Q. How many NA values do we have? You can use several functions to test this, for example: ``sum()``, ``table()``
 
 Now let's remove those genes.
 
@@ -40,6 +34,7 @@ Now let's remove those genes.
 
 7. Use this object as index to only display genes from the _``res``_ object that have a valid ``padj``. Once you are satisfied with your command line, store the result in the same _``res``_ object. If you check the number of genes you ended up with, it should be **19510**.
 
+**Q3. What does the histogram tell you? Looking at the MA plot, approximately what are your highest and lowest P-values? How many genes with a p-adjusted value of NA did you have?**
 
 ***
 ### Next: [R RNAseq VII: Results](https://github.com/bcfgothenburg/HT20/wiki/GEx-RNAseq-VII:-Results) 
