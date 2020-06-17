@@ -7,17 +7,11 @@ We can now explore our data a little bit more. We can focus on genes that are si
 
 2. Use this object as index to display the selected genes. Store the results in an object named _``res_sig``_
 
->Q. How many significant genes do you have?
-
 Let's sort our data
 
 3. Sort your significant genes based on their fold change using the ``order()`` function. Store the results as an object
 
 4. Use this object as index to display the ordered genes. Store the results in an object named _``res_sig_sorted``_
-
->Q. Is the most significant gene, up or down regulated? 
-
->Q. What are the most upregulated and downregulated genes? Sort your data based on their ``log2FoldChange``
 
 At this point, you can save your results into a file. You could use the ``write.table()`` function for instance.
 
@@ -42,11 +36,10 @@ sig2heatmap_Mean <- sig2heatmap - rowMeans(sig2heatmap)
 
 Use the ``pheatmap()`` function to plot this object. Remember to use the color scheme we set at the beginning. Besides, to make it prettier try the ``show_rownames`` argument.
  
->Q. What does the heatmap tell you?
-
 DESeq has a useful function, ``plotCounts()``, that plots the counts of individual genes across samples. Use the genes you 
 found to be the most up and downregulated ones.
 
+**Q4. How many significant genes do you have? Which ones of your significant genes is the most upregulated, downregulated What conclusions do you draw from your heatmap?**
 
 
 _OPTIONAL_
