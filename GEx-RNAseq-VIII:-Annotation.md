@@ -17,6 +17,12 @@ Adding different types of identifiers to our significant genes help us to use we
 
 You could now save your annotated data!
 
+**_OPTIONAL_ (Annotation using annotationdbi instead)**
+
+Sometimes there are issues with the serverconnection for biomaRt. In that case you can perform the annotation using the package ``AnnotationDbi`` instead, read more on how to use the tool [here](https://www.bioconductor.org/packages/release/bioc/vignettes/AnnotationDbi/inst/doc/IntroToAnnotationPackages.pdf)
+
+To annotate your data you need to use the function ``mapIds()`` within ``AnnotationDbi``. 
+
 
 ***
 ### Home: [Gene expression analysis using R](https://github.com/bcfgothenburg/HT20/wiki/Gene-expression-using-R)
