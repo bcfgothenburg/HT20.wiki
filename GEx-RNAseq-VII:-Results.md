@@ -39,7 +39,7 @@ Use the ``pheatmap()`` function to plot this object. Remember to use the color s
 DESeq has a useful function, ``plotCounts()``, that plots the counts of individual genes across samples. Use the genes you 
 found to be the most up and downregulated ones.
 
-**Q4. How many significant genes do you have? Which ones of your significant genes is the most upregulated, downregulated What conclusions do you draw from your heatmap?**
+**Q4. How many significant genes do you have? Which one of your significant genes is the most upregulated, downregulated? What conclusions do you draw from your heatmap?**
 
 
 _OPTIONAL_
