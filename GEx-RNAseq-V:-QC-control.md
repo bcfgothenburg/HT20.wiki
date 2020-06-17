@@ -13,10 +13,6 @@ There are two main data transformation functions within DESeq, one is the ``rlog
 
 3. Use the ``plotPCA()`` function on the transformed object
 
->Q. What can you conclude from the graph?
-
->Q. How many genes are used to produce this graph?
-
 
 **Distance plot using ``pheatmap()``**
 
@@ -27,8 +23,6 @@ Here we will evaluate how similar or different the samples are based on the over
 2. Create the corresponding matrix with the ``as.matrix()`` function
  
 3. Use ``pheatmap()`` to plot your distance matrix
-
->Q. What can you conclude from this plot?
 
 We can prettify our plot, by adding colors according to the sample group. This is quite handy when you have a lot of samples and it is hard to see the labels (for instance).
 
@@ -52,7 +46,7 @@ annotation_colors <- list(
 
 6. Now plot again your distance matrix, but now add the ``annotation_col`` and ``annotation_colors`` arguments
 
-**Q2. What do you conclude from the clustering, can the PCA and the heatmap in the same way? Are there any sample outliers?**
+**Q2. What do you conclude from the clustering, does the PCA and the heatmap reflect eachother? Are there any sample outliers?**
 
 
 _OPTIONAL_
