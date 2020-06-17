@@ -32,7 +32,7 @@ Now let's remove those genes.
 
 6. Save the indexes of genes that are not NA in an object. To do this, you can add a ``!`` _(not)_ before your ``is.na(res$padj)`` function.
 
-7. Use this object as index to only display genes from the _``res``_ object that have a valid ``padj``. Once you are satisfied with your command line, store the result in the same _``res``_ object. If you check the number of genes you ended up with, it should be **19510**.
+7. Use this object as index to only display genes from the _``res``_ object that have a valid ``padj``. Once you are satisfied with your command line, store the result in the same _``res``_ object. If you check the number of genes you ended up with, it should be **19511**.
 
 **Q3. What does the histogram tell you? Looking at the MA plot, approximately what are your highest and lowest P-values? How many genes with a p-adjusted value of NA did you have?**
 
