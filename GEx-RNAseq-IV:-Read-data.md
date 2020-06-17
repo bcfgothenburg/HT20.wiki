@@ -19,7 +19,7 @@ Have a look at the ``geneCounts.txt`` file. You will notice that the columns are
 
 5. Explore the _``dds``_ object. You will see that this is a DESeqDataSet class where the rownames are the genes and the colnames are the samples. To access the actual data use the ``assay()`` function on the _``dds``_ object.
 
-
+**Q.1: How many genes (rows) and samples (columns) do you have in your matrix?** 
 
 ***
 ### Next: [R RNAseq V: QC control](https://github.com/bcfgothenburg/HT20/wiki/GEx-RNAseq-V:-QC-control)
