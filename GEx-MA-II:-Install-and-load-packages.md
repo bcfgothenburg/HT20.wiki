@@ -7,17 +7,10 @@ to study which genes respond to estrogen (and also which ones respond
 early and late, although we will not look at that aspect today).-->
 
 1.  For this lab we need the packages limma, affy, oligo, annotate,
-    <!--estrogen,--> gplots and
-    hugene10sttranscriptcluster.db<!--hgu95av2.db-->. They contain
+    <!--estrogen,--> gplots and hugene10sttranscriptcluster.db<!--hgu95av2.db-->. They contain
     functions and data that we will use. All except `gplots` are
     bioconductor packages. `gplots` is available on CRAN. Install the
     packages using the following code:
-
-1.  For this lab we need the packages limma, affy, oligo, annotate,
-    <!--estrogen,--> gplots and hgu95av2.db. They contain functions and
-    data that we will use. All except gplots are bioconductor packages.
-    gplots is available on CRAN. Install the packages using the
-    following code:
 
 <!-- end list -->
 
@@ -31,15 +24,6 @@ BiocManager::install(c("limma", "affy","oligo","annotate",
                        "hugene10sttranscriptcluster.db"))
 ```
 
-``` r
-install.packages("gplots")
-
-if (!requireNamespace("BiocManager", quietly = TRUE))
-    install.packages("BiocManager")
-
-BiocManager::install(c("limma", "affy","oligo","annotate","hgu95av2.db"))
-BiocManager::install("hugene10sttranscriptcluster.db")
-```
 
 2.  Load all the packages using the function `library()`.
 
@@ -51,4 +35,4 @@ BiocManager::install("hugene10sttranscriptcluster.db")
 ### Home: [Gene expression analysis using R](https://github.com/bcfgothenburg/HT20/wiki/Gene-expression-using-R) 
 ***
 
-_Developed by Arvid Sondén 2016. Revised by Maria Nethander 2017. Revised by Malin Östensson 2019_
+_Developed by Arvid Sondén 2016. Revised by Maria Nethander 2017. Revised by Malin Östensson 2019-2020_
