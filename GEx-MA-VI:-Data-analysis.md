@@ -9,9 +9,9 @@ data\!
       - within each phenotype we will compare the two diseases,
       - then we will also within each disease compare the two phenotypes.
       1. For the design matrix, first create a combined vector of the disease and phenotype vectors using `paste0`:
-```
-Treat <- factor(paste(targets$disease,targets$phenotype,sep="."))
-```
+      ```
+      Treat <- factor(paste(targets$disease,targets$phenotype,sep="."))
+      ```
 1.  First we need to create a design matrix. We will only compare the
     absent and present samples (see the targets file) even though there
     are more possible analyses to do here.
