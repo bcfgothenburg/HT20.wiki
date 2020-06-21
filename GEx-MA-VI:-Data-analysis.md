@@ -4,6 +4,12 @@ _Course: Gene expression analysis using R (SC00034)
 Now the data is loaded and annotated. It’s time to start analyzing the
 data\!
 
+1.  First we need to create a design matrix. We will do a few different
+    comparisons;
+      - within each phenotype we will compare the two diseases
+        (unpaired),
+      - then we will also within each disease compare the two phenotypes
+        (paired).
 1.  First we need to create a design matrix. We will only compare the
     absent and present samples (see the targets file) even though there
     are more possible analyses to do here.
