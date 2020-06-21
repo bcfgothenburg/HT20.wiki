@@ -23,6 +23,9 @@ _Course: Gene expression analysis using R (SC00034)_
         a variable.
     2.  Use the results form `decideTests()` as argument in `table()`
         function, to learn how many probes are up- and down regulated.
+    3.  Now also use the function `vennDiagram()` to see how many genes
+        are common in the different comparisons. The input to the
+        vennDiagram function is the results matrix you created above. Include your venn diagram in your report.
 
 <!-- end list -->
 3.  The `volcanoplot()` function can be used to create a volcano plot.
@@ -36,9 +39,6 @@ _Course: Gene expression analysis using R (SC00034)_
         the names arguments together with the Symbol vector from the
         genes data frame stored in your model fit.
     2.  Save these plots and include it in your report.
-    3.  Now also use the function `vennDiagram()` to see how many genes
-        are common in the different comparisons. The input to the
-        vennDiagram function is the results matrix you created above. Include your venn diagram in your report.
 
 <!-- end list -->
 
