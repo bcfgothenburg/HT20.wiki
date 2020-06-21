@@ -12,6 +12,13 @@ data\!
       ```
       Treat <- factor(paste(targets$disease,targets$phenotype,sep="."))
       ```
+      2.  Use the `model.matrix()` function to create the design matrix,
+        for comparing the two diseases and the phenotypes, giving it the
+        Treat vector. Start with the example code below and fill in the
+        correct vector.
+      ```
+      design <- model.matrix(~ 0 + ... )
+      ```
 1.  First we need to create a design matrix. We will only compare the
     absent and present samples (see the targets file) even though there
     are more possible analyses to do here.
