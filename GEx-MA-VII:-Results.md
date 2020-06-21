@@ -12,9 +12,9 @@ _Course: Gene expression analysis using R (SC00034)_
     2.  Use the number of probes together with your linear fit and the contrast as
         arguments to the `topTable()` function to create four tables with
         all probes.
-    3.  **How many probes that have significant adjusted p-values on the
+    3.  How many probes that have significant adjusted p-values on the
         0.05 level, for each of the 4 contrsts? Write these values in
-        your report**
+        your report.
     
 <!-- end list -->
 2.  The `decideTests()` function returns a 0 for each non-significant
@@ -35,7 +35,7 @@ _Course: Gene expression analysis using R (SC00034)_
         significant after adjusting for multiple tests. You should use
         the names arguments together with the Symbol vector from the
         genes data frame stored in your model fit.
-    2.  **Save this plot and include it in your report**
+    2.  Save these plots and include it in your report.
 
 <!-- end list -->
 
