@@ -19,6 +19,11 @@ data\!
       ```
       design <- model.matrix(~ 0 + ... )
       ```
+      3.  Change the column names of the design matrix to “CD.infl”,
+        “CD.nInfl”,“UC.infl” and “UC.nInfl”
+      ```
+      colnames(design) <- c( ... )
+      ```
 1.  First we need to create a design matrix. We will only compare the
     absent and present samples (see the targets file) even though there
     are more possible analyses to do here.
