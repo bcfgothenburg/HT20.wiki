@@ -24,8 +24,9 @@ link: https://guse.sharefile.eu/d-s1c544a680044a99a
 <!-- end list -->
 
 ``` r
-readdir <- system.file("extdata", package = "estrogen")
+readdir <- "dataAffy"
 ```
+
 
 2.  Here you can choose one of 2 options:
     
