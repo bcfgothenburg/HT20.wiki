@@ -5,15 +5,17 @@ _Course: Gene expression analysis using R (SC00034)_
     genes. You can use the number argument to extract more rows. The
     `nrow()` function usually gives the number of rows of a data frame
     or matrix, but can also be used on your linear fit to extract the
-    number of probes.
+    number of probes. Use the argument `coef=` to specify which contrast
+    you are interested in.
     1.  Use the `nrow()` function to find out the number of probes in
         your data.
-    2.  Use the number of probes together with your linear fit as
-        arguments to the `topTable()` function to create a table with
+    2.  Use the number of probes together with your linear fit and the contrast as
+        arguments to the `topTable()` function to create four tables with
         all probes.
     3.  **How many probes that have significant adjusted p-values on the
-        0.05 level? Write this value in your report**
-
+        0.05 level, for each of the 4 contrsts? Write these values in
+        your report**
+    
 <!-- end list -->
 2.  The `decideTests()` function returns a 0 for each non-significant
     test, a 1 if upregulated, and -1 if downregulated.
@@ -44,4 +46,4 @@ _Course: Gene expression analysis using R (SC00034)_
 ### Home: [Gene Expression Analysis using R](https://github.com/bcfgothenburg/HT20/wiki/Gene-expression-using-R)
 ***
 
-_Developed by Arvid Sondén 2016. Revised by Maria Nethander 2017. Revised by Malin Östensson 2019_
+_Developed by Arvid Sondén 2016. Revised by Maria Nethander 2017. Revised by Malin Östensson 2019-2020_
