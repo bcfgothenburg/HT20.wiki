@@ -13,7 +13,7 @@ _Course: Gene expression analysis using R (SC00034)_
         arguments to the `topTable()` function to create four tables with
         all probes.
     3.  How many probes that have significant adjusted p-values on the
-        0.05 level, for each of the 4 contrsts? Write these values in
+        0.05 level, for each of the 4 contrasts? Write these values in
         your report.
     
 <!-- end list -->
@@ -36,9 +36,13 @@ _Course: Gene expression analysis using R (SC00034)_
         the names arguments together with the Symbol vector from the
         genes data frame stored in your model fit.
     2.  Save these plots and include it in your report.
+    3.  Now also use the function `vennDiagram()` to see how many genes
+        are common in the different comparisons. The input to the
+        vennDiagram function is the results matrix you created above. Include your venn diagram in your report.
 
 <!-- end list -->
 
+4.  **Which pairs of comparisons have the most common genes?**
 
 ***
 ### Next: [If you have time I](https://github.com/bcfgothenburg/HT20/wiki/GEx-MA-VIII:-If-you-have-time-I) 
