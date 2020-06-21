@@ -55,7 +55,7 @@ readdir <- "dataAffy"
 <!-- end list -->
 
 ``` r
-targets<-readTargets("targLimma.txt", path=readdir)
+targets<-readTargets("targets.txt", path=readdir)
 ```
 
 7.  Take a look your targets object to learn what information is
