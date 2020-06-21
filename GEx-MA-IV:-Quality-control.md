@@ -26,8 +26,9 @@ normalize and background arguments, and you will still get an
         function to create one boxplots for each of your two
         ExpressionSet objects. Also use the main argument to set
         suitable titles to the two plots.
-    * At the top of the plot window in RStudio there is a button called Export that you can use to save your plots.
-    * **Add the boxplots of both your data sets (with and without background correction and/or normalization) to your report.**
+    * At the top of the plot window in RStudio there is a button called Export that you can use to save your plots. When you write your code in a rmarkdown file figures will be included in the resulting word/pdf/html file.
+    * Add the boxplots of both your data sets (with and without background correction and/or normalization) to your report.
+
 
 3.  The `plotMDS()` function makes MDS plots. It can read
     `ExpressionSet` objects so you don’t need to use the `exprs()`
