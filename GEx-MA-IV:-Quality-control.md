@@ -34,8 +34,9 @@ normalize and background arguments, and you will still get an
     `ExpressionSet` objects so you don’t need to use the `exprs()`
     function here.
       - Use the `plotMDS()` to create one MDS plot for each of your two
-        ExpressionSet objects
-      - **Include the two MDSplots in your report.**
+        ExpressionSet objects, use the `col` argument to label the
+        patient groups and/or phenotypes in different colors.
+      - *Include the two MDSplots in your report.*
 
 4.  **Write a comment in your report about the differences you can see
     before and after normalization and background correction.**
