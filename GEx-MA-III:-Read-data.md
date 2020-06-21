@@ -1,14 +1,25 @@
 _Course: Gene expression analysis using R (SC00034)_
 <hr>
 
+## Download and read data
 
-All installed packages are saved in the same place, each one in a
-separate folder. In the estrogen package folder there is a folder called
-`extdata` where the Affymetrix data that we will use is stored. This is
-where we will read our data, but not work with it.
+The data used for this exercise is available at
+<https://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-2967/> To
+simplify the download and analysis we have prepared the raw data in the
+following
+link: https://guse.sharefile.eu/d-s1c544a680044a99a
 
-1.  Use the function `system.file()` to locate this folder and save the
-    path into a variable that you call `readdir`
+1.  Here you can choose one of 2 options:
+    
+    1.  In Rstudio create a new project with the option “new directory”,
+        name the folder/project e.g. Microarray
+    2.  Create a new folder on your computer where you will save this
+        exercise. Use `setwd()` to set this folder to your current
+        working directory.
+
+2.  Put the folder `dataAffy` in the project folder that you created.
+    Save the path to this folder into a variable that you call `readdir`
+
 
 <!-- end list -->
 
