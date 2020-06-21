@@ -64,18 +64,23 @@ targets<-readTargets("targets.txt", path=readdir)
 <!-- end list -->
 
 ``` r
-targets
+head(targets)
 ```
 
-    ##            Name     FileName Target estrogen time.h
-    ## low10-1  low10A  low10-1.cel neg10h   absent     10
-    ## low10-2  low10B  low10-2.cel neg10h   absent     10
-    ## high10-1  hi10A high10-1.cel est10h  present     10
-    ## high10-2  hi10B high10-2.cel est10h  present     10
-    ## low48-1  low48A  low48-1.cel neg48h   absent     48
-    ## low48-2  low48B  low48-2.cel neg48h   absent     48
-    ## high48-1  hi48A high48-1.cel est48h  present     48
-    ## high48-2  hi48B high48-2.cel est48h  present     48
+    ##         Source.Name Individual    Name    FileName         disease
+    ## 164_I_        164_I        164  164_I_  164_I_.CEL Crohn's disease
+    ## 164_II       164_II        164  164_II  164_II.CEL Crohn's disease
+    ## 183_I         183_I        183   183_I   183_I.CEL Crohn's disease
+    ## 183_II       183_II        183  183_II  183_II.CEL Crohn's disease
+    ## 2114_I       2114_I       2114  2114_I  2114_I.CEL Crohn's disease
+    ## 2114_II     2114_II       2114 2114_II 2114_II.CEL Crohn's disease
+    ##                           phenotype
+    ## 164_I_  non-inflamed colonic mucosa
+    ## 164_II      inflamed colonic mucosa
+    ## 183_I   non-inflamed colonic mucosa
+    ## 183_II      inflamed colonic mucosa
+    ## 2114_I  non-inflamed colonic mucosa
+    ## 2114_II     inflamed colonic mucosa
 
 8.  We will now read all the data into R. Since we work with Affymetrix
     data we use
