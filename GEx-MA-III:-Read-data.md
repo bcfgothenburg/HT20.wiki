@@ -12,7 +12,7 @@ link: https://guse.sharefile.eu/d-s1c544a680044a99a
 1.  Here you can choose one of 2 options:
     
     1.  In Rstudio create a new project with the option “new directory”,
-        name the folder/project e.g. Microarray
+        name the folder/project e.g. *Microarray*
     2.  Create a new folder on your computer where you will save this
         exercise. Use `setwd()` to set this folder to your current
         working directory.
@@ -27,16 +27,8 @@ link: https://guse.sharefile.eu/d-s1c544a680044a99a
 readdir <- "dataAffy"
 ```
 
-
-2.  Here you can choose one of 2 options:
-    
-    1.  In Rstudio create a new project with the option “new directory”,
-        name the folder/project e.g. *Microarray*
-    2.  Create a new folder on your computer where you will save this
-        exercise. Use `setwd()` to set this folder to your current
-        working directory.
-
-3.  Open a new R-script file in R and save it in this directory.
+3.  Open a new (R-script or) R notebook file in R and save it in your working
+    directory (Microarray).
 
 4.  You can use the `dir()` function to look at what is in the current
     working directory. Also, you can use another file path as argument
@@ -46,12 +38,12 @@ readdir <- "dataAffy"
         working directory.
       - Use `dir()` to see what files are in the “extdata” folder.
 
-5.  All files with a .cel ending are data files, and the `targLimma.txt`
+5.  All files with a .CEL ending are data files, and the `targets.txt`
     file is our targets file.
     
       - Go to this directory in Windows Explorer/Finder (or a similar
-        file manager on other operating systems) and open targLimma.txt
-        in a text editor to see how it looks.
+        file manager on other operating systems) and open targets.txt
+        in a text editor or excel to see how it looks.
 
 6.  Now use the `readTargets()` function to read the targets file, and
     save it as a variable called targets. The file is already in a nice
