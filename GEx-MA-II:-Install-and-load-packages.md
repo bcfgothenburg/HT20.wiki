@@ -27,6 +27,11 @@ BiocManager::install(c("limma", "oligo","annotate",
 
 2.  Load all the packages using the function `library()`.
 
+3.  **Use the function `sessionInfo()` to see which versions you are
+    using of the R packages. Write which versions of the above packages
+    you are using in your report.**
+
+
 <!-- end list -->
 
 ***
