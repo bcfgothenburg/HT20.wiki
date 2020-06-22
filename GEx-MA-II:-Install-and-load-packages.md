@@ -6,7 +6,7 @@ breast cancer cells using Affymetrix HGU95av2 arrays, where the aim is
 to study which genes respond to estrogen (and also which ones respond
 early and late, although we will not look at that aspect today).-->
 
-1.  For this lab we need the packages limma, affy, oligo, annotate,
+1.  For this lab we need the packages limma, oligo, annotate,
     <!--estrogen,--> gplots and hugene10sttranscriptcluster.db<!--hgu95av2.db-->. They contain
     functions and data that we will use. All except `gplots` are
     bioconductor packages. `gplots` is available on CRAN. Install the
@@ -20,7 +20,7 @@ install.packages("gplots")
 if (!requireNamespace("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 
-BiocManager::install(c("limma", "affy","oligo","annotate",
+BiocManager::install(c("limma", "oligo","annotate",
                        "hugene10sttranscriptcluster.db"))
 ```
 
