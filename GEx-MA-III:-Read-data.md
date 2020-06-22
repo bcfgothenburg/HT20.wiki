@@ -117,4 +117,4 @@ head(targets)
 ### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT20/wiki/Gene-expression-using-R) 
 ***
 
-_Developed by Arvid Sondén 2016. Revised by Maria Nethander 2017. Revised by Malin Östensson 2019_
+_Developed by Arvid Sondén 2016. Revised by Maria Nethander 2017. Revised by Malin Östensson 2019-2020_
