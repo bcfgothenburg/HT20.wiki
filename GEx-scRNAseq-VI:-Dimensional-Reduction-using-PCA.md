@@ -5,7 +5,7 @@ New its time to reduce the dimensions on the scaled data and visualize the data.
 
 1. Use `RunPCA()` with default settings to reduce the dimensions. 
 
-2. Make a Dim-Plot using `DimPlot()` and specify `redutcion` method. 
+2. Make a Dim-Plot using `DimPlot()` and specify `reduction` method. 
 
 You can also visualize the PCs by plotting a heat map for every PC. 
 
