@@ -23,6 +23,6 @@ For this analysis we will be using a brain [dataset](http://www.brainimmuneatlas
 
 ***
 ### Next: [Quality control and filtering](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-III:-QC---quality-control-and-filtering)
-### Previous: [Install and load packages](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-I:-Install-and-load-packages)
+### Previous: [Instructions](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-I:-Instructions)
 
 _Developed by Vanja Börjesson, 2019._
