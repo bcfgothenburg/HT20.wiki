@@ -5,7 +5,7 @@ _Course: Gene expression analysis using R (SC00034)_
 
 This is a very important step in the analysis. It is here you remove most of the cells and genes that can create biases due to cell duplicates, cell lysis and cells with very few reads in total. The best way of getting to know your data is by plotting. 
 
-1. Calculate the percentage of mitochondrial gene expression for every cell by using `PercentageFeatureSet()`. Make sure to use the correct pattern `"^mt-"`, ``, in some datasets it can be uppercase and in some lowercase. Assign the new data as metadata in the object `object[["percent.mt"]] <-`. If you are unsure you used the correct pattern, one way to check is to use the `sum()` function, if the sum is 0 then it's probably not correct.
+1. Calculate the percentage of mitochondrial gene expression for every cell by using `PercentageFeatureSet()`. Make sure to use the correct pattern `"^mt-"`, in some datasets it can be uppercase and in some lowercase. Assign the new data as metadata in the object `object[["percent.mt"]] <-`. If you are unsure you used the correct pattern, one way to check is to use the `sum()` function, if the sum is 0 then it's probably not correct.
 
 Now do the plotting
 
@@ -25,7 +25,7 @@ Have a good look at the scatter plots and try to decide on where you want to put
 
 1. Filter out the cells using the thresholds you decided on based on the plots. Use the Seurat function `subset()` to do this. 
 
->Q. How many cells and genes do we have left in our dataset?
+**Q. How many cells and genes do we have left in our dataset?**
 
 ***
 ### Next: [Normalization and scaling](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-V:-Normalize-and-scale-the-data)
