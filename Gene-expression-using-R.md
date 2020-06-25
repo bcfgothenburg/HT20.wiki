@@ -34,8 +34,8 @@ Some exercises for the course:
     * [Annotation](https://github.com/bcfgothenburg/HT20/wiki/GEx-RNAseq-VIII:-Annotation) 
 
   * scRNAseq
-    * [Install and load packages](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-I:-Install-and-load-packages)
-    * [Load dataset](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-II:-Load-dataset)
+    * [Instructions](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-I:-Instructions)    
+    * [Install packages and load dataset](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-II:-Install-packages-and-load-dataset)
     * [Quality control and filtering](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-III:-QC---quality-control-and-filtering)
     * [Normalization and Scaling](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-V:-Normalize-and-scale-the-data)
     * [Dimensional reduction](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-VI:-Dimensional-Reduction-using-PCA)
