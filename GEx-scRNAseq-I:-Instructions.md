@@ -12,7 +12,7 @@ Upload your report in CANVAS by 28th September.
 Good Luck!      
 
 ***
-### Next: [Load dataset](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-II:-Load-dataset)   
+### Next: [Install packages and load dataset](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-II:-Install-packages-and-load-dataset)   
 ### Home: [Gene expression using R](https://github.com/bcfgothenburg/HT20/wiki/Gene-expression-using-R)
 
 ***
