@@ -16,4 +16,4 @@ Good Luck!
 ### Home: [Gene expression using R](https://github.com/bcfgothenburg/HT20/wiki/Gene-expression-using-R)
 
 ***
-_Developed by Vanja Börjesson, 2019._
+_Developed by Vanja Börjesson 2019. Revised by Vanja Börjesson 2020._
