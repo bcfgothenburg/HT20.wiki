@@ -11,15 +11,15 @@ There are many software packages for analyzing single cell RNA data; Monocle, Sc
 
 For this analysis we will be using a brain [dataset](http://www.brainimmuneatlas.org/download.php) from mouse. The dataset we will use today is the "16M old APPS/PS1 and WT aggregate". Download the Gene-cell count matrix and unzip the folder (`tar xvzf` or `unzip`). If you are interested, have a look at the article [nature neuroscience](https://www.nature.com/articles/s41593-019-0393-4) based on these datasets.          
 
-3. Read in the count data into R using the Seurat function `Read10X()`.     
+4. Read in the count data into R using the Seurat function `Read10X()`.     
 
-4. Look at the data to see the structure and dimensions.
+5. Look at the data to see the structure and dimensions.
 
-5. Create a Seurat object where counts and all metadata will be stored using `createSeuratObject()`. When creating the object, remove genes that are expressed in fewer than 3. cell, and remove cells that have less then 200 genes expressed. You can change the numbers if you want.   
+6. Create a Seurat object where counts and all metadata will be stored using `createSeuratObject()`. When creating the object, remove genes that are expressed in fewer than 3. cell, and remove cells that have less then 200 genes expressed. You can change the numbers if you want.   
 
-6. Take a look at the object again. 
+7. Take a look at the object again. 
 
->Q. How many genes and cells where removed?
+**Q. How many genes and cells where removed?**
 
 ***
 ### Next: [Quality control and filtering](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-III:-QC---quality-control-and-filtering)
