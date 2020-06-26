@@ -26,7 +26,7 @@ Now its time to determine how many PCs to use for downstream analysis. To many P
 
 7. Plot an elbow plot using function `ElbowPlot()`.
 
->Q. How many PCs would you decide to continue with?
+**Q. How many PCs would you decide to continue with? And why?**
 
 
 ***
