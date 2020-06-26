@@ -24,6 +24,10 @@ In the following step you will subset the cell type you are interested in and th
 
 6. Perform differential expression analysis using the function `FindMarkers()`. Specify `ident.1=` as APP/PS1 and `ident.2=WT`. To speed ap the analysis also add `only.pos = TRUE, min.pct = 0.25, logfc.threshold = 0.001`. Assign the markers to `markers`.
 
+Remember that 
+* ID 1 = WT         
+* ID 2 = APP/PS1       
+
 7. Take a look at the top 10 positive markers for APP/PS1 `top10 <- markers %>% group_by(...) %>% top_n(n = 10, wt = avg_logFC)`
 
 8. Visualize the expression of some of these genes using `VlnPlot()`, `FeaturePlot()` or `DotPlot()`.
