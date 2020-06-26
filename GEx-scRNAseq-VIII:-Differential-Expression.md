@@ -7,8 +7,12 @@ Try and see if you can classify any of your clusters as a specific cell type bas
 
 1. Use the plot function `FeaturePlot()`to visualize where this markers are expressed.   
 
-2. When you think you have the correct cluster classified as your cell type, then add this info as new meta data `brain_object_14_03$orig_clusters <- Idents(brain_object_14_03) # Save the original clusters as meta first`    
-This is an example on how you can add the new annotations as meta:  
+2. When you think you have the correct cluster classified as your cell type, then add this info as new meta data 
+
+`brain_object_14_03$orig_clusters <- Idents(brain_object_14_03) # Save the original clusters as meta first`    
+
+This is an example on how you can add the new annotations as meta: 
+ 
 `clusters <- c('0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12') # Create a vector with the original clusters.`      
 `new_class <- c('0', '1', '2', '3', '4', '5', 'T-cells', '7', '8', '9', '10', '11', '12') # Create vector with the new annotations`     
 `brain_object_14_03$new_annotation <- plyr::mapvalues(x = brain_object_14_03$orig_clusters, from = clusters, to = new_class) # And add as meta data`
