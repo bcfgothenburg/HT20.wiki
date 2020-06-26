@@ -26,6 +26,8 @@ Now its time to determine how many PCs to use for downstream analysis. To many P
 
 7. Plot an elbow plot using function `ElbowPlot()`.
 
+The number you choose depends on the biological question you have. More PCs might find rare subtypes of cells, but might also add some noise to your analysis. 
+
 **Q. How many PCs would you decide to continue with? And why?**
 
 
