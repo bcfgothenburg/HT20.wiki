@@ -15,16 +15,16 @@ The barcodes is usually a - followed by a number. In this case, all barcodes end
 
 4. Add this info to the meta data in our object by first adding the numbers `sapply(strsplit(colnames(brain_object), split='-'), '[[',2)`. Remember that you add this meta data by assigning it to `object$new_meta`. 
 
-5. Look to check that you have the meta data in the object `head(object@meta.data)`
+5. Look to check that you have the meta data in the object `head(object@meta.data)`.
+
+6. Them make a new plot but this time add `group.by=`.  
 
 You can visualize the different PCs by plotting a heat map for every PC. 
-
-3. Make a heat map by using `DimHeatmap()`. Plot the first 9 PCs and set `cells = 500` to speed up the analysis.  
 
 
 Now its time to determine how many PCs to use for downstream analysis. To many PCs ads more noise to the data, and to few do not give as enough information. One way of deciding how many PCs to use is by making an elbow plot which shows how many standard variations that is explained in every PC. 
 
-4. Plot an elbow plot using function `ElbowPlot()`.
+7. Plot an elbow plot using function `ElbowPlot()`.
 
 >Q. How many PCs would you decide to continue with?
 
@@ -34,4 +34,4 @@ Now its time to determine how many PCs to use for downstream analysis. To many P
 ### Previous: [Normalization and scaling](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-V:-Normalize-and-scale-the-data)
 
 ***
-_Developed by Vanja Börjesson, 2019._
+_Developed by Vanja Börjesson 2019. Revised by Vanja Börjesson 2020._
