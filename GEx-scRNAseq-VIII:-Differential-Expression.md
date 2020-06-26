@@ -22,22 +22,22 @@ In the following step you will subset the cell type you are interested in and th
 5. Before running the DE analysis we need to change the Idents of this object (that means the main meta data that seurat uses for analysis). We are going to use the conditions (APP/PS1 and WT) in the comparison and need to add this as the object Ident. 
 `Idents(Object) <- '...' # add the condition meta name instead of ... `
 
-1. Perform differential expression analysis using the function `FindMarkers()`. Add `only.pos = TRUE, min.pct = 0.25, logfc.threshold = 0.001` to speed up the analysis. 
+6. Perform differential expression analysis using the function `FindMarkers()`. Specify `ident.1=` as APP/PS1 and `ident.2=WT`. To speed ap the analysis also add `only.pos = TRUE, min.pct = 0.25, logfc.threshold = 0.001`. Assign the markers to `markers`.
 
-2. Take a look at the 2 top markers for every cluster `top10 <- neuron.markers %>% group_by(cluster) %>% top_n(n = 10, wt = avg_logFC)`
+7. Take a look at the top 10 positive markers for APP/PS1 `top10 <- markers %>% group_by(...) %>% top_n(n = 10, wt = avg_logFC)`
 
-3. Visualize the expression of some of these genes using `VlnPlot()`, `FeaturePlot()` and `DotPlot()`.
+8. Visualize the expression of some of these genes using `VlnPlot()`, `FeaturePlot()` or `DotPlot()`.
 
-4. Do a heat map using `DoHeatMap()` describing the expression for the top10 genes of each cluster. The features will be `top10$gene`
+9. Do a heat map using `DoHeatmap()` showing the expression for the top10 genes of each condition by adding `features=top10$gene` as argument.
 
->Q. Do any of your cluster correspond to a specific cell type? 
+**Q. In this cell type, do APP/PS1 differ a lot from WT? What are the top positive marker genes?** 
 
 
-Well done everyone! Now you have a good understanding about what information you can get from singe-cell RNA-seq.
+Well done everyone! Now you have a good understanding about what information you can get out from singe-cell RNA-seq data.
 
 ***
 ### Home: [Gene expression using R](https://github.com/bcfgothenburg/HT20/wiki/Gene-expression-using-R)
 ### Previous: [Clustering](https://github.com/bcfgothenburg/HT20/wiki/GEx-scRNAseq-VII:-Clustering)
 
 ***
-_Developed by Vanja Börjesson, 2019._
+_Developed by Vanja Börjesson, 2019. Revised by Vanja Börjesson 2020._
