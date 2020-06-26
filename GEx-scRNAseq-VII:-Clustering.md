@@ -1,7 +1,7 @@
 _Course: Gene expression analysis using R (SC00034)_
 <hr>
 
-Now it's time to cluster our cells. Seurat uses a graph-based method to cluster the cells based on the PCs you choose to use. Here, you can always go back and try with different number of PCs to get slightly different results. Depends on the biological question you have. More PCs might find rare subtypes of cells, but might also add some noise to your analysis. 
+Now it's time to cluster our cells. Seurat uses a graph-based method to cluster the cells based on the PCs you choose to use. Here, you can always go back and try with different number of PCs to get slightly different results. The number you choose depends on the biological question you have. More PCs might find rare subtypes of cells, but might also add some noise to your analysis. 
 
 1. Start clustering your cells by creating the graph using the function `FindNeighbors()`, define how many dimensions you would like to use. 
 
