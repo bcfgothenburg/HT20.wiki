@@ -28,9 +28,9 @@ Remember that
 * ID 1 = WT         
 * ID 2 = APP/PS1       
 
-7. Take a look at the top 10 positive markers for APP/PS1 `top10 <- markers %>% group_by(...) %>% top_n(n = 10, wt = avg_logFC)`
+7. Take a look at the top 10 positive markers for APP/PS1 and WT `top10 <- markers %>% group_by(cluster) %>% top_n(n = 10, wt = avg_logFC)`
 
-8. Visualize the expression of some of these genes using `VlnPlot()`, `FeaturePlot()` or `DotPlot()`.
+8. Visualize the expression of one/some of these genes using `VlnPlot()`, `FeaturePlot()` or `DotPlot()`.
 
 9. Do a heat map using `DoHeatmap()` showing the expression for the top10 genes of each condition by adding `features=top10$gene` as argument.
 
