@@ -22,7 +22,7 @@ In the following step you will subset the cell type you are interested in and th
 5. Before running the DE analysis we need to change the Idents of this object (that means the main meta data that seurat uses for analysis). We are going to use the conditions (APP/PS1 and WT) in the comparison and need to add this as the object Ident. 
 `Idents(Object) <- '...' # add the condition meta name instead of ... `
 
-6. Perform differential expression analysis using the function `FindMarkers()`. Specify `ident.1=` as APP/PS1 and `ident.2=WT`. To speed ap the analysis also add `only.pos = TRUE, min.pct = 0.25, logfc.threshold = 0.001`. Assign the markers to `markers`.
+6. Perform differential expression analysis using the function `FindAllMarkers()`. To speed ap the analysis also add `only.pos = TRUE, min.pct = 0.25, logfc.threshold = 0.001`. Assign the markers to `markers`.
 
 Remember that 
 * ID 1 = WT         
