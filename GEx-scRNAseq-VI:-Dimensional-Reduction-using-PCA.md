@@ -7,7 +7,17 @@ New its time to reduce the dimensions on the scaled data and visualize the data.
 
 2. Make a Dim-Plot using `DimPlot()` and specify `reduction` method. 
 
-You can also visualize the PCs by plotting a heat map for every PC. 
+One way to look at batch effects in our data is by looking at the PCA coloured based on the samples. To do this we need to add sample info to our meta data. Usually different samples will get a different tag on the cell barcodes. 
+
+3. Take a look at the cell barcodes and see if you can see the tags. One way is by using the head(colnames()) function. 
+
+The barcodes is usually a - followed by a number. In this case, all barcodes ending with -1 is the WT, and the ones ending with -2 is the APP/PI1 sample. 
+
+4. Add this info to the meta data in our object by first adding the numbers `sapply(strsplit(colnames(brain_object), split='-'), '[[',2)`. Remember that you add this meta data by assigning it to `object$new_meta`. 
+
+5. Look to check that you have the meta data in the object `head(object@meta.data)`
+
+You can visualize the different PCs by plotting a heat map for every PC. 
 
 3. Make a heat map by using `DimHeatmap()`. Plot the first 9 PCs and set `cells = 500` to speed up the analysis.  
 
