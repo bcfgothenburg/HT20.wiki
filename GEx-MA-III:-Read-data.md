@@ -36,7 +36,7 @@ readdir <- "dataAffy"
     
       - Use `dir()` to take a look at what files are in your current
         working directory.
-      - Use `dir()` to see what files are in the “extdata” folder.
+      - Use `dir()` to see what files are in the “dataAffy” folder.
 
 5.  All files with a .CEL ending are data files, and the `targets.txt`
     file is our targets file.
