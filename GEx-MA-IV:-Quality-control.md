@@ -23,7 +23,7 @@ normalize and background arguments, and you will still get an
     matrix. Instead you can translate your ExpressionSet object to a
     data frame using the `exprs()` function.
       - Use the `boxplot()` function together with the `exprs()`
-        function to create one boxplots for each of your two
+        function to create one boxplot for each of your two
         ExpressionSet objects. Also use the main argument to set
         suitable titles to the two plots.
     * At the top of the plot window in RStudio there is a button called Export that you can use to save your plots. When you write your code in a rmarkdown file figures will be included in the resulting word/pdf/html file.
