@@ -42,7 +42,7 @@ _Course: Gene expression analysis using R (SC00034)_
 
 <!-- end list -->
 
-4.  **Which pairs of comparisons have the most common genes?**
+4.  **Which pairs of comparisons have the most common significant genes?**
 
 ***
 ### Next: [If you have time I](https://github.com/bcfgothenburg/HT20/wiki/GEx-MA-VIII:-If-you-have-time-I) 
