@@ -20,7 +20,7 @@ data\!
       design <- model.matrix(~ 0 + ... )
       ```
       3.  Change the column names of the design matrix to “CD.infl”,
-        “CD.nInfl”,“UC.infl” and “UC.nInfl”
+        “CD.nInfl”, “UC.infl” and “UC.nInfl”
       ```
       colnames(design) <- c( ... )
       ```
