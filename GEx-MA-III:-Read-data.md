@@ -27,7 +27,7 @@ link: https://guse.sharefile.eu/d-s1c544a680044a99a
 readdir <- "dataAffy"
 ```
 
-3.  Open a new (R-script or) R notebook file in R and save it in your working
+3.  Open a new (R-script or) Rmarkdown file in R and save it in your working
     directory (Microarray).
 
 4.  You can use the `dir()` function to look at what is in the current
