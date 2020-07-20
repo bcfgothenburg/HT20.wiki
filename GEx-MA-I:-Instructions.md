@@ -4,7 +4,7 @@ _Course: HT20 Gene expression analysis using R (SC00034)_
 
 This is an exercise in Microarray Expression Analysis. To pass this part
 of the course you need to hand in a short report from this lab. Create
-an rmarkdown report using the following template:
+an rmarkdown report using the template.
 
 Your report should include code, text and figures.
 One question per exercise is highlighted bold. These question needs to be addressed in your report to pass this course.
