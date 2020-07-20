@@ -7,7 +7,7 @@ which genes we have in our dataset.
 1.  The function `fData()` can extract feature data from your
     ExpressionSet objects.
 
-Take a look at the head of the feature data from your normalized data
+Take a look at the head of the feature data from your background corrected and normalized data
 set.
 
 ``` r
