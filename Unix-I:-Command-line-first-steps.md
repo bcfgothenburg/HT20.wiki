@@ -156,7 +156,7 @@ Create a directory called ``temp`` using ``mkdir``, then remove it using the ``r
 
 ## Displaying the contents of a file on the screen
 
-clear (clear screen)
+``clear`` (clear screen)
 
 This command is quite handy when you have a busy screen. At the prompt, type:
 
