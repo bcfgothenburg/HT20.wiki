@@ -15,7 +15,7 @@ early and late, although we will not look at that aspect today).-->
 <!-- end list -->
 
 ``` r
-install.packages("gplots")
+install.packages("gplots","statmod")
 
 if (!requireNamespace("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
