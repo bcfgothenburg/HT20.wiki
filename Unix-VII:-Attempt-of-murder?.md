@@ -37,7 +37,7 @@ Read the README file, where usually instructions for installing the program are 
 more README
 ```
 
-After having an idea of how the installation should be done, type the following::
+After having an idea of how the installation should be done, type the following:
 
 ```
 ./configure --prefix=/path_to_where_you_want_to_install_clustalw2/clustal-omega-1.2.1
@@ -84,11 +84,13 @@ to:
 ```
 >P1.BCM.RT
 ```
+Remember to add your command line in the report.
 
-Save the modified sequences into a file and run again ``clustalw2``. Open the corresponding dendogram
-in ``FigTree``.
+Save the modified sequences into a file and run again ``clustalw2``. Open the corresponding dendogram in ``FigTree``.
 
 >**Q1. Is there any evidence that the defendant was guilty?**
+
+Attach the prettified dendrogram to the report.
 
 ***
 
