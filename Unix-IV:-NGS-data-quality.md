@@ -17,18 +17,18 @@ As a quick reminder, fastq files look like this (a more thorough description [he
         +
         ##(('(((''1,-.-33348FFFFFFFFFF,8/1/77777FFFFFFFF<<
 
->**Q1. How many sequences are there in Read1 and Read2?**
+>**Q1. How many sequences are there in Read1 and Read2? Add the command line you used**
 
 Let's look at the quality. 
 
 Remember that the fourth row indicates the quality of the sequence read.
 ``#`` indicates a low nucleotide quality (=2).
 
->**Q2. How many sequences are there where all the nucleotides in a read are ``#``? In other words, how many sequences we will be discarding because we can not trust that sequence due to its really low quality?**
+>**Q2. How many sequences are there where all the nucleotides in a read are ``#``? In other words, how many sequences we will be discarding because we can not trust that sequence due to its really low quality? Add the command line you used**
 
 If we say that sequences with more than 20 consecutive ``#``'s are bad quality reads,
 
->**Q3. Which is the percentage of bad quality reads, for Read1 and Read2?**
+>**Q3. Which is the percentage of bad quality reads, for Read1 and Read2? Add the command line you used**
 
 To inspect the overall quality of the sequences,
 we will use [FastQC]( http://www.bioinformatics.babraham.ac.uk/projects/fastqc/), which is already installed in the server. To know how to use the tool run:
@@ -52,7 +52,7 @@ Now filter the sequences with ``fastq_quality_filter``, a program from the
   * -Q 33
 ```
 
->**Q4. How many reads do you have now?**
+>**Q4. How many reads do you have now? Add the command line you used**
 
 Run ``fastQC`` on the filtered files and compare their quality to the quality of the raw files.
 
