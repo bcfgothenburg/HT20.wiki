@@ -12,7 +12,7 @@ First, we need to map our reads (``Fly_R1.fastq.gz`` and ``Fly_R2.fastq.gz``) to
 
 [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) is one of many mappers that can be used to align sequencing reads to long reference sequences. If you type ``bowtie2`` you will get a pretty big list of different parameters!. 
 
->**Q1. What would be a minimum command line to run bowtie2 using ``Fly_R1.fastq.gz`` and ``Fly_R2.fastq.gz`` as input read files? You can use ``Bowtie2Index/genome`` as the Index filename prefix**
+>**Q1. What would be a minimum command line to run bowtie2 using ``Fly_R1.fastq.gz`` and ``Fly_R2.fastq.gz`` as input read files? You can use ``Bowtie2Index/genome`` as the Index filename prefix. Add the command line you used**
 
 ### Please don't run! Since it can take a long time! 
 
@@ -20,7 +20,7 @@ Instead, copy the alignment file ``Fly.sam.gz`` from ``/home/marcela/unix/files/
 
 The ``SAM`` format harbors information on where and how each read is mapped in relation to the genome. [Here](https://genome.sph.umich.edu/wiki/SAM) is more complete explanation of the SAM format. Have look at it!
 
->**Q2. How many reads are mapped to the chromosome `3R`?**
+>**Q2. How many reads are mapped to the chromosome `3R`? Add the command line you used**
 
 The next step is to compress this data type into a BAM file, the binary format of SAM. For that we will be using [samtools](http://www.htslib.org/doc/samtools.html), a set of tools to manipulate alignments:
 
@@ -62,7 +62,7 @@ One way to compare the lists is to have them in the same format. Reformat ``Fly_
 
 Select the top 50 most expressed genes for each approach.
 
->**Q4. How many highly covered genes are shared by the two methods? Hint: use ``comm``**
+>**Q4. How many highly covered genes are shared by the two methods? Hint: use ``comm``.Add the command line you used**
 
 
  
