@@ -34,7 +34,7 @@ To inspect the overall quality of the sequences,
 we will use [FastQC]( http://www.bioinformatics.babraham.ac.uk/projects/fastqc/), which is already installed in the server. To know how to use the tool run:
 
 ```
-fastqc -h 
+/home/marcela/bin/FastQC/fastqc -h 
 ```
 
 Once you have run the program, open the ``html`` reports and have a quick look:
