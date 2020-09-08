@@ -13,15 +13,15 @@ Copy ``Samples.vcf.tar.gz`` from ``/home/marcela/unix/files`` and *untar* it. Yo
 
 Inspect the ``S1.vcf`` file and answer: 
 
->**Q1. How many SNPs do you have per chromosome?**
+>**Q1. How many SNPs do you have per chromosome? Add the command line you used**
 
->**Q2. Are there any insertions or deletions? If so, how many?**
+>**Q2. Are there any insertions or deletions? If so, how many? Add the command line you used**
 
 The 7th column (FILTER) in a VCF file indicates which SNPs have passed certain thresholds
 (if you ``grep FILTER``
 on your VCF file, you can see which filters have been used)
 
->**Q3. How many SNPs have passed all these filters?**
+>**Q3. How many SNPs have passed all these filters? Add the command line you used**
 
 The 10th column in a VCF file, has information about the predicted genotype of the mutation:
 
@@ -50,14 +50,14 @@ Sometimes we have a lot of samples to process in the same way. In this cases, we
 
 Try this expression, understanding what it is doing.
 
->**Q4. How many confident homozygous SNPs in chr14 are found in each sample? Are there any SNPs found across all samples? If so, how many?**
+>**Q4. How many confident homozygous SNPs in chr14 are found in each sample? Are there any SNPs found across all samples? If so, how many? Add the command line you used**
 
 It is common to share this lists among your peers. So let's practice to pack and compress the files you have created:
 
 ```
 tar -cvzf SNP_pass_homozygous.tar.gz *pass.homozygous.vcf 
 ```
->**Q5. What does _-cvzf_ mean? How many times was the file compressed?**
+>**Q5. What does _-cvzf_ mean? How many times was the file compressed? Add the command line you used**
 
 Keep working with ``S1.vcf``. A common next step is to annotate our candidate SNPs to give priority to those
 SNPs in coding regions, especially those which nucleotide changes make an  impact the aminoacid
@@ -88,7 +88,7 @@ Several files will be created. For this exercise focus on the one with
 extension ``annovar.hg19_multianno.txt``. Have a look at the file, if you need more
 info to understand it, go to the ANNOVAR [webpage](http://annovar.openbioinformatics.org/en/latest/user-guide/startup/).
 
->**Q6. What are the top most mutated genes in ``S1`` that harbor aminoacid changes?**
+>**Q6. What are the top most mutated genes in ``S1`` that harbor aminoacid changes? Add the command line you used**
 
 ***
 ### Next: [Unix VII: Attempt of murder?](https://github.com/bcfgothenburg/HT20/wiki/Unix-VII:-Attempt-of-murder%3F) 
