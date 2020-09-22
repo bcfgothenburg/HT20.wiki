@@ -1,12 +1,13 @@
 _Course: Gene expression analysis using R (SC00034)_
 <hr>
 
-This practical will introduce you to the post-processing of RNAseq data. We will perform a differential expression analysis to identify relevant genes that are involved in Leishmaniasis (a disease caused by protozoan parasites of the genus Leishmania and spread by the bite of certain types of sandflies). The raw data can be accessed from the [ENA](http://www.ebi.ac.uk/ena) (European Nucleotide Archive) database, under the project ``E-MTAB-4902``. If you wan to learn more about this study, you can find the article [here](https://academic.oup.com/jid/article-lookup/doi/10.1093/infdis/jiw446).
+This is an exercise in RNA sequencing Analysis. To pass this part of the course you need to hand in a short report from this lab. Create an rmarkdown report using the following template:
 
-As part of the examination you need to hand in a short report from this lab (2 pages max). Write a short summary of the different steps needed to generate a list of statistically significant genes starting from the count table (input data). Add some general conclusions and don't forget to include some plots!.
+Your report should include code, text and figures. One question per exercise is highlighted bold. These question needs to be addressed in your report to pass this course.
 
+The report should be rendered as Word, pdf or html and should contain code, plots and replies to the questions. You need to also include your code.
 
-When you are done, hand it in as you have been instructed earlier.
+Upload your report in CANVAS by 28th September.
 
 Good Luck!
 
