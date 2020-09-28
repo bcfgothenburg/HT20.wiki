@@ -7,8 +7,6 @@ Your report should include code, text and figures. One question per exercise is 
 
 The report should be rendered as Word, pdf or html and should contain code, plots and replies to the questions. You need to also include your code.
 
-Upload your report in CANVAS by 28th September.
-
 Good Luck!
 
 ***
