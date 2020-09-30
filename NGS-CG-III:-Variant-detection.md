@@ -1,7 +1,8 @@
 _Course: HT20 Analysis of next generation sequencing data (SC00204)_
 <hr>
 
-``MuTect2`` is a somatic SNP and indel caller that combines the somatic genotyping engine of the original [``MuTect``](https://www.nature.com/articles/nbt.2514) with the assembly-based machinery of ``HaplotypeCaller``. To get help and learn about input options, type:
+``"MuTect2`` is a somatic variant caller that uses local assembly and realignment to detect SNVs and indels. Mutect2 is based on several probabilistic models for genotyping and filtering that work well with and without a matched normal sample and for all sequencing depths." https://www.biorxiv.org/content/biorxiv/early/2019/12/02/861054.full.pdf
+To get help and learn about input options, type:
 
 ```
 java -jar $GATK_HOME/GenomeAnalysisTK.jar -T MuTect2 --help
@@ -52,4 +53,3 @@ Extract the likely somatic variants from ``sample.mutect.vcf`` calls and save th
 ### Previous: [NGS CG II: Alignment preprocessing](https://github.com/bcfgothenburg/HT20/wiki/NGS-CG-II:-Alignment-preprocessing)
 ***
 _Revised by Marcela Dávila and Katarina Truvé, 2019._
-
