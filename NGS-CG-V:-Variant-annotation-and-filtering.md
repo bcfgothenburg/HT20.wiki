@@ -12,24 +12,26 @@ you will be provided with help on how to use the script. First we convert the vc
 ```
 $ANNOVAR_HOME/convert2annovar.pl -format vcf4 -allsample -withfreq PASS.sampleid.filtered.somatic.vcf > PASS.sampleid.filtered.somatic.avinput
 ```
-as before, remember to exchange sampled with the correct name.
+as before, remember to exchange sampleid with the correct name.
 
 Then use the following command to annotate your ``.avinput`` file:
 
 ```
 $ANNOVAR_HOME/table_annovar.pl -buildver hg19 \
+   PASS.sampleid.filtered.somatic.avinput \
    -out sampleid \
    -protocol refGene,exac03,cosmic70,ljb26_all,clinvar_20200316 \
    -operation g,f,f,f,f \
    -nastring . \
-   -vcfinput sampleid.mutect.somatic.vcf \
+   -otherinfo \
    $ANNOVAR_HOME/humandb/
 ```
 
 Where:
 
 * ``sampleid`` should be replaced with ``HCC1143`` or ``HCC1954``
-* The path to ``$ANNOVAR_HOME/humandb/`` should be provided in the end of the command since that directory contains all data files used for annotation.
+* The path to ``$ANNOVAR_HOME/humandb/`` should be provided in the command since that directory contains all data files used for annotation.
+* otherinfo keeps information about allele frequencies for the tumor and normal, that was added with the command -withfreq above.
 
 >Q9. How many of filtered somatic variants in your samples are located in exons?
 
