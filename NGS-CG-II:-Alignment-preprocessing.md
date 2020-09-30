@@ -19,7 +19,9 @@ Please check this link for an explanation how the read groups are used.
 https://gatk.broadinstitute.org/hc/en-us/articles/360035890671-Read-groups
 
 >Q1. What does the LB tag tell you? 
+
 >Q2. Did any of the files have more than one LB tag? 
+
 >Q3. Which tag is used for base quality score recalibration BQSR?
 
 Now look at the top rows and not just the @RG rows.
@@ -27,6 +29,7 @@ Now look at the top rows and not just the @RG rows.
 `$bin/samtools-1.9/samtools view -H sample.bam | head`
 
 >Q4. Which assembly was used for the mapping?
+
 >Q5. How was the file sorted? (SO:)
 
 
