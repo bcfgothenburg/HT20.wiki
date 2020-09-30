@@ -56,7 +56,13 @@ Extract the likely somatic variants from ``sampleid.filtered.somatic.vcf`` calls
 
 >Q10. How many SNVs were judged to be somatic?
 
->Q11. Are there any INDELS detected to be somatic? If so, how many? 
+look at the variants: 
+
+`more PASS.sampleid.filtered.somatic.vcf`
+
+>Q11. What kind of information do you want to add to the file?
+
+>Q12. Can you see any INDELS detected to be somatic? If so, how many? 
 
 ***
 ### Next: [NGS CG V: Variant annotation and filtering](https://github.com/bcfgothenburg/HT20/wiki/NGS-CG-V:-Variant-annotation-and-filtering)
