@@ -51,6 +51,7 @@ If you ran on zipped files, now gunzip before proceeding.
 >Q9. How many unfiltered SNVs were detected by ``MuTect2``? (wc sampleid.filtered.somatic.vcf)
 
 Extract the likely somatic variants from ``sampleid.filtered.somatic.vcf`` calls and save them in a file. 
+
 `grep PASS sampleid.filtered.somatic.vcf > PASS.sampleid.filtered.somatic.vcf`
 
 >Q10. How many SNVs were judged to be somatic?
