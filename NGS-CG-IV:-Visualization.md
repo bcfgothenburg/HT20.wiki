@@ -26,9 +26,9 @@ Zoom in one or some of the filtered mutations
 
 
 ***
+### Next: [NGS CG VI: Tumor contamination](https://github.com/bcfgothenburg/HT20/wiki/NGS-CG-VI:-Tumor-contamination)
 ### Next: [NGS CG V: Variant annotation and filtering](https://github.com/bcfgothenburg/HT20/wiki/NGS-CG-V:-Variant-annotation-and-filtering)
 ### Previous: [NGS CG III: Variant detection](https://github.com/bcfgothenburg/HT20/wiki/NGS-CG-III:-Variant-detection)
 ***
 
 _Revised by Marcela Dávila and Katarina Truvé, 2019._
-
