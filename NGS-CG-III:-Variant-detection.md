@@ -35,7 +35,7 @@ The output file ``sampleid.mutect.vcf`` will contain all potential SNVs in ``vcf
 
 ### Filter the detected mutations
 
-Now you now have to make a second step and filter the variants. ``MuTect2`` filters to remove false positives such as likely sequencing errors, and the germline variants of the sample. Potential somatic SNVs will be detected and annotated as ``PASS``.
+Now you have to make a second step and filter the variants. ``MuTect2`` filters to remove false positives such as likely sequencing errors, and the germline variants of the sample. Potential somatic SNVs will be detected and annotated as ``PASS``.
 
 ```
 gatk --java-options "-Xmx4g" FilterMutectCalls 
