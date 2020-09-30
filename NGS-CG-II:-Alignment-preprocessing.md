@@ -4,9 +4,9 @@ _Course: HT20 Analysis-of-next-generation-sequencing-data (SC00204)_
 Your analysis will be limited to a small region: ``17:1000000-9000000``, simply because the entire genome would take days to analyze and the important thing is that you learn how to use the algorithms.
 You will start with ``bam`` files that were generated according to ``GATK’s`` best practice for variant discovery (tumor and normal ``bam`` files were generated separately).
 
-Start by running through the analysis for one of the samples, and save all commands to a text file. If you have time you can analyze the second sample as well in the end of the exercise (it will be faster this time since you have saved all commands).
+Tip: Start by running through the analysis for one of the samples, and save all commands to a text file.  Then it will be faster next time since you have saved all commands.
 
-## AddOrReplaceReadGroups
+## Check the header information and ReadGroups
 
 Use ``picard tools`` to update the readgroup information in the tumor and normal bam files. ``Picard`` is a java program and ``AddOrReplaceReadGroups`` is started like this:
 
@@ -85,4 +85,3 @@ Where:
 ***
 
 _Revised by Marcela Dávila and Katarina Truvé, 2019._
-
