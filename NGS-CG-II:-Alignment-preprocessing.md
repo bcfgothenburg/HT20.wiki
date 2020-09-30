@@ -28,7 +28,7 @@ https://gatk.broadinstitute.org/hc/en-us/articles/360035890671-Read-groups
 
 Now look at the top rows and not just the @RG rows.
 
-`$bin/samtools-1.9/samtools view -H sample.bam | head`
+`$bin/samtools-1.9/samtools view -H sample.normal.bam | head`
 
 >Q5. Which assembly was used for the mapping?
 
@@ -36,11 +36,17 @@ Now look at the top rows and not just the @RG rows.
 
 ## Create an index for each bam file
 
-Before we continue, we need to create new index files for all bam files:
+Before we continue, we need to create new index files for all four bam files:
 
 `$bin/samtools-1.9/samtools/index sample.tumor.bam`
 
+Check that you have created index files in your library:
 
+`ls –lrt`
+
+A suffix is a group of letters added to the end of a word. 
+
+>Q7. What is the suffix of your index files?
 
 
 
