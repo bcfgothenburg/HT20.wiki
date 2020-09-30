@@ -24,7 +24,7 @@ Zoom in one or some of the filtered mutations
 
 >Q8. Do you agree with MuTect2 in not flagging the mutation(s) as PASS?
 
-
+Now, let's look at the effect of normal contamination.
 ***
 ### Next: [NGS CG VI: Tumor contamination](https://github.com/bcfgothenburg/HT20/wiki/NGS-CG-VI:-Tumor-contamination)
 ### Previous: [NGS CG V: Variant annotation and filtering](https://github.com/bcfgothenburg/HT20/wiki/NGS-CG-V:-Variant-annotation-and-filtering)
