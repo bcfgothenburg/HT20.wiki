@@ -31,7 +31,7 @@ Set the environment by adding the following paths to your ``.bashrc`` (located i
 
 ```
 PICARD_HOME=$bin
-GATK_HOME=$bin/GATK_3.5
+GATK_HOME=$bin/gatk-4.1.8.1
 ANNOVAR_HOME=$bin/annovar_2018
 bundle=/home/teacher2/cancer_genomics/bundle
 data=/home/teacher2/cancer_genomics/data
@@ -70,4 +70,3 @@ List the content of your ``cancer_dir`` and inspect what you have there before c
 ***
 
 _Revised by Marcela Dávila and Katarina Truvé, 2019._
-
