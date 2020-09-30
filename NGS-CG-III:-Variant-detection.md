@@ -48,21 +48,21 @@ gatk --java-options "-Xmx4g" FilterMutectCalls
 Note gatk can be run one both zipped and unzipped files.
 If you ran on zipped files, now gunzip before proceeding.
 
->Q9. How many unfiltered SNVs were detected by ``MuTect2``? (wc sampleid.filtered.somatic.vcf)
+>Q10. How many unfiltered SNVs were detected by ``MuTect2``? (wc sampleid.filtered.somatic.vcf)
 
 Extract the likely somatic variants from ``sampleid.filtered.somatic.vcf`` calls and save them in a file. 
 
 `grep PASS sampleid.filtered.somatic.vcf > PASS.sampleid.filtered.somatic.vcf`
 
->Q10. How many SNVs were judged to be somatic?
+>Q11. How many SNVs were judged to be somatic?
 
 look at the variants: 
 
 `more PASS.sampleid.filtered.somatic.vcf`
 
->Q11. Can you see any INDELS detected to be somatic? If so, how many?
+>Q12. Can you see any INDELS detected to be somatic? If so, how many?
 
->Q12. What kind of information do think would be good to add to the file?
+>Q13. What kind of information do think would be good to add to the file?
 
  
 
