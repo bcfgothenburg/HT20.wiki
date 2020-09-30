@@ -31,7 +31,7 @@ Where:
 
 * ``sampleid`` should be replaced with ``HCC1143`` or ``HCC1954``
 * The path to ``$ANNOVAR_HOME/humandb/`` should be provided in the command since that directory contains all data files used for annotation.
-* otherinfo keeps information about allele frequencies for the tumor and normal, that was added with the command -withfreq above.
+* -otherinfo keeps information about allele frequencies for the tumor and normal, that was added with the command -withfreq above.
 
 It could be much easier to read the file if you download it to your computer and open it in `excel`. Download the files named
 *.multianno.txt
