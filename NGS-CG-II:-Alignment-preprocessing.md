@@ -8,7 +8,7 @@ Tip: Start by running through the analysis for one of the samples, and save all 
 
 ## Check the header information and ReadGroups
 
-As you have learnt earlier the ``picard tool AddOrReplaceReadGroups`` can be used to update the readgroup information. When you want to know what readgroup are in a bamfile you need to use ``samtools``to look at the header rows. -H means you only want to see the header rows. Please replace sample with HCC1143 or HCC1954 and normal or tumor as appropriate. Look at all four files.
+As you have learnt earlier the ``picard tool AddOrReplaceReadGroups`` can be used to update the readgroup information. When you want to know what readgroup are in a bamfile you need to use ``samtools``to look at the header rows. -H means you only want to see the header rows. Please `replace sample with HCC1143 or HCC1954 and normal or tumor as appropriate`. Look at all four files.
 
 ```
 $bin/samtools-1.9/samtools view -H sample.normal.bam | grep '^@RG'
@@ -24,13 +24,22 @@ https://gatk.broadinstitute.org/hc/en-us/articles/360035890671-Read-groups
 
 >Q3. Which tag is used for base quality score recalibration BQSR?
 
+>Q4. What are the names of the SM tag for the four files?
+
 Now look at the top rows and not just the @RG rows.
 
 `$bin/samtools-1.9/samtools view -H sample.bam | head`
 
->Q4. Which assembly was used for the mapping?
+>Q5. Which assembly was used for the mapping?
 
->Q5. How was the file sorted? (SO:)
+>Q6. How was the file sorted? (SO:)
+
+## Create an index for each bam file
+
+Before we continue, we need to create new index files for all bam files:
+
+`$bin/samtools-1.9/samtools/index sample.tumor.bam`
+
 
 
 
