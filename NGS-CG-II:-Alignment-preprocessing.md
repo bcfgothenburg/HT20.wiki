@@ -8,11 +8,14 @@ Tip: Start by running through the analysis for one of the samples, and save all 
 
 ## Check the header information and ReadGroups
 
-Use ``picard tools`` to update the readgroup information in the tumor and normal bam files. ``Picard`` is a java program and ``AddOrReplaceReadGroups`` is started like this:
+As you have learnt earlier the ``picard tool AddOrReplaceReadGroups`` can be used to update the readgroup information. When you want to know what readgroup are in a bamfile you need to use ``samtools``to look at the header rows. -H means you only want to see the header rows. Please replace sample with HCC1143 or HCC1954 and normal or tumor as appropriate. Look at all four files.
 
 ```
-java -jar $PICARD_HOME/picard.jar AddOrReplaceReadGroups
+$bin/samtools-1.9/samtools view -H sample.normal.bam | grep '^@RG'
+
 ```
+
+Please check this link for an explanation how the read groups are used.
 
 When you start the program without input parameters as above, you will be provided with a help page that describes how to use the program and which parameter options that are available.
 
