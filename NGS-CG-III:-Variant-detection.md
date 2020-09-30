@@ -14,8 +14,7 @@ The below commands takes ≈ 5  minutes to run. Time for a cup of coffee? Please
 
 
 ```
-nohup $GATK_HOME/gatk \
-   -T MuTect2 \
+nohup $GATK_HOME/gatk MuTect2 \
    -R $bundle/human_g1k_v37.fasta \
    -I:sample.tumor.bam \
    -I:sample.normal.bam \
@@ -40,18 +39,23 @@ Now you now have to make a second step and filter the variants. ``MuTect2`` filt
 
 ```
 gatk --java-options "-Xmx4g" FilterMutectCalls 
--V name.somatic.vcf.gz 
--O name.filtered.somatic.vcf.gz 
+-V sampleid.somatic.vcf.gz 
+-O sampleid.filtered.somatic.vcf.gz 
 -R $bundle/human_g1k_v37.fasta
 ```
+* ``sampleid`` should be replaced with ``HCC1143`` or ``HCC1954``
 
-Extract the likely somatic variants from ``sample.mutect.vcf`` calls and save them in a file (``sampleid.mutect.somatic.vcf``):
+Note gatk can be run one both zipped and unzipped files.
+If you ran on zipped files, now gunzip before proceeding.
 
->Q8. How many unfiltered SNVs were detected by ``MuTect2``?
+>Q9. How many unfiltered SNVs were detected by ``MuTect2``? (wc sampleid.filtered.somatic.vcf)
 
->Q5. How many SNVs were judged to be somatic?
+Extract the likely somatic variants from ``sampleid.filtered.somatic.vcf`` calls and save them in a file. 
+`grep PASS sampleid.filtered.somatic.vcf > PASS.sampleid.filtered.somatic.vcf`
 
->Q6. Are there any INDELS detected to be somatic? If so, how many? If not, why were they filtered out?
+>Q10. How many SNVs were judged to be somatic?
+
+>Q11. Are there any INDELS detected to be somatic? If so, how many? 
 
 ***
 ### Next: [NGS CG IV: Visualization](https://github.com/bcfgothenburg/HT20/wiki/NGS-CG-IV:-Visualization)
