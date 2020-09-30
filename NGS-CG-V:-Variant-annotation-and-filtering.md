@@ -12,7 +12,7 @@ you will be provided with help on how to use the script. First we convert the vc
 ```
 $ANNOVAR_HOME/convert2annovar.pl -format vcf4 -allsample -withfreq PASS.sampleid.filtered.somatic.vcf > PASS.sampleid.filtered.somatic.avinput
 ```
-as before, remember to exchange sampleid with the correct name.
+As before, remember to exchange sampleid with the correct name.
 
 Then use the following command to annotate your ``.avinput`` file:
 
@@ -33,6 +33,10 @@ Where:
 * The path to ``$ANNOVAR_HOME/humandb/`` should be provided in the command since that directory contains all data files used for annotation.
 * otherinfo keeps information about allele frequencies for the tumor and normal, that was added with the command -withfreq above.
 
+It could be much easier to read the file if you download it to your computer and open it in `excel`. Download the files named
+*.multianno.txt
+
+For the two samples answer the following questions:
 >Q9. How many of filtered somatic variants in your samples are located in exons?
 
 >Q10. How many of the filtered somatic variants are present in the ``Exac03`` database?
@@ -43,7 +47,7 @@ Where:
 
 >Q13. Both samples ``HCC1143`` and ``HCC1954`` should have a non-synonymous somatic mutation(s) in exon(s) of the ``TP53`` gene. Based on the different predictions, would you expect this change to be a damaging to the protein?
 
->Q14. How many reads of the ``TP53`` mutations supports the alternative and reference alleles respectively in your sample? Please visualize this by looking at the mutation in ``IGV``.
+>Q14. How many reads of the ``TP53`` mutations supports the alternative and reference alleles respectively in your sample? 
 
 >Q15. Based on the allele frequencies of the ``TP53`` mutations, what fraction of the cells in the tumor sample appear to have this mutation?
 
