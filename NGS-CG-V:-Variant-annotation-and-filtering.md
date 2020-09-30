@@ -42,7 +42,6 @@ Where:
 Now, let's look at the effect of normal contamination.
 
 ***
-### Next: [NGS CG VI: Tumor contamination](https://github.com/bcfgothenburg/HT20/wiki/NGS-CG-VI:-Tumor-contamination)
 ### Next: [NGS CG IV: Visualization](https://github.com/bcfgothenburg/HT20/wiki/NGS-CG-IV:-Visualization)
 ### Previous: [NGS CG IV: Visualization](https://github.com/bcfgothenburg/HT20/wiki/NGS-CG-IV:-Visualization)
 ***
