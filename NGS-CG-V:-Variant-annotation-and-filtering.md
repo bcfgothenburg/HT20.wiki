@@ -37,22 +37,22 @@ It could be much easier to read the file if you download it to your computer and
 *.multianno.txt
 
 For the two samples answer the following questions:
->Q9. How many of filtered somatic variants in your samples are located in exons?
+>Q14. How many of filtered somatic variants in your samples are located in exons?
 
->Q10. How many of the filtered somatic variants are present in the ``Exac03`` database?
+>Q15. How many of the filtered somatic variants are present in the ``Exac03`` database?
 
->Q11. How many of the filtered somatic variants are present in the ``Cosmic70`` database?
+>Q16. How many of the filtered somatic variants are present in the ``Cosmic70`` database?
 
->Q12. Is any of the filtered somatic variant present in both the ``Cosmic70`` and ``Exac03`` databases? In which genes?
+>Q17. Is any of the filtered somatic variant present in both the ``Cosmic70`` and ``Exac03`` databases? In which genes?
 
->Q13. Both samples ``HCC1143`` and ``HCC1954`` should have a non-synonymous somatic mutation(s) in exon(s) of the ``TP53`` gene. Based on the different predictions, would you expect this change to be a damaging to the protein?
+>Q18. Both samples ``HCC1143`` and ``HCC1954`` should have a non-synonymous somatic mutation(s) in exon(s) of the ``TP53`` gene. Based on the different predictions, would you expect this change to be a damaging to the protein?
 
->Q14. How many reads of the ``TP53`` mutations supports the alternative and reference alleles respectively in your sample? 
+>Q19. How many reads of the ``TP53`` mutations supports the alternative and reference alleles respectively in your sample? 
 
->Q15. Based on the allele frequencies of the ``TP53`` mutations, what fraction of the cells in the tumor sample appear to have this mutation?
+>Q20. Based on the allele frequencies of the ``TP53`` mutations, what fraction of the cells in the tumor sample appear to have this mutation?
 
 
-Now, let's look at the effect of normal contamination.
+
 
 ***
 ### Next: [NGS CG IV: Visualization](https://github.com/bcfgothenburg/HT20/wiki/NGS-CG-IV:-Visualization)
