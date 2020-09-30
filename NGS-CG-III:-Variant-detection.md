@@ -30,11 +30,19 @@ Where:
 The output file ``sampleid.mutect.vcf`` will contain all potential SNVs in ``vcf`` format. Have a look and check the different ``FILTERS`` that ``Mutect2`` applies when detecting SNVs (you will be referring to them later). Remember that a ``vcf`` file contains meta information in lines starting with ``##``, a header line starting with ``#CHROM``, and data lines containing the genetic variants. A detailed description of the VCF format can be found [here](http://samtools.github.io/hts-specs/VCFv4.2.pdf).
 
 >Q8. What columns do the header line of your ``sampleid.mutect.vcf`` file contain? (the one starting with #CHROM)
+
 >Q9. Where in the ``sampleid.mutect.vcf`` file can you find information about the number of reads supporting each allele of specific SNV in a specific sample?
 
 ### Filter the detected mutations
 
-``MuTect2`` has in-built filters (as seen earlier) to remove false positives such as likely sequencing errors, and the germline variants of the sample. Potential SNVs will be detected and annotated as ``PASS``.
+Now you now have to make a second step and filter the variants. ``MuTect2`` filters to remove false positives such as likely sequencing errors, and the germline variants of the sample. Potential somatic SNVs will be detected and annotated as ``PASS``.
+
+```
+gatk --java-options "-Xmx4g" FilterMutectCalls 
+-V name.somatic.vcf.gz 
+-O name.filtered.somatic.vcf.gz 
+-R $bundle/human_g1k_v37.fasta
+```
 
 Extract the likely somatic variants from ``sample.mutect.vcf`` calls and save them in a file (``sampleid.mutect.somatic.vcf``):
 
