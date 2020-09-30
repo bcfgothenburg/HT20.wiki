@@ -7,7 +7,14 @@ _Course: HT20 Analysis of next generation sequencing data (SC00204)_
 $ANNOVAR_HOME/table_annovar.pl 
 ```
 
-you will be provided with help on how to use the script. Please use the following command to annotate your filtered ``vcf`` file:
+you will be provided with help on how to use the script. First we convert the vcf file to annovar format which makes it easier to read. 
+
+```
+$ANNOVAR_HOME/convert2annovar.pl -format vcf4 -allsample -withfreq PASS.sampleid.filtered.somatic.vcf > PASS.sampleid.filtered.somatic.avinput
+```
+as before, remember to exchange sampled with the correct name.
+
+Then use the following command to annotate your ``.avinput`` file:
 
 ```
 $ANNOVAR_HOME/table_annovar.pl -buildver hg19 \
