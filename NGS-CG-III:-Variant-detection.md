@@ -58,8 +58,7 @@ Extract the likely somatic variants from ``sampleid.filtered.somatic.vcf`` calls
 >Q11. Are there any INDELS detected to be somatic? If so, how many? 
 
 ***
-### Next: [NGS CG IV: Visualization](https://github.com/bcfgothenburg/HT20/wiki/NGS-CG-IV:-Visualization)
-
+### Next: [NGS CG V: Variant annotation and filtering](https://github.com/bcfgothenburg/HT20/wiki/NGS-CG-V:-Variant-annotation-and-filtering)
 ### Previous: [NGS CG II: Alignment preprocessing](https://github.com/bcfgothenburg/HT20/wiki/NGS-CG-II:-Alignment-preprocessing)
 ***
 _Revised by Marcela Dávila and Katarina Truvé, 2019._
