@@ -6,7 +6,7 @@ _Course: HT20 Analysis of next generation sequencing data (SC00204)_
 To get help and learn about input options, type:
 
 ```
-java -jar $GATK_HOME/GenomeAnalysisTK.jar -T MuTect2 --help
+$GATK_HOME/gatk MuTect2 --help
 ```
 
 You should run ``MuTect2`` with the following options, and use ``nohup`` to run it in the background:
@@ -14,7 +14,7 @@ The below commands takes ≈ 5  minutes to run. Time for a cup of coffee? Please
 
 
 ```
-nohup java -jar $GATK_HOME/GenomeAnalysisTK.jar \
+nohup $GATK_HOME/gatk \
    -T MuTect2 \
    -R $bundle/human_g1k_v37.fasta \
    -I:sample.tumor.bam \
