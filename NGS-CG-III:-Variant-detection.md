@@ -9,31 +9,28 @@ java -jar $GATK_HOME/GenomeAnalysisTK.jar -T MuTect2 --help
 ```
 
 You should run ``MuTect2`` with the following options, and use ``nohup`` to run it in the background:
+The below commands takes ≈ 5  minutes to run. Time for a cup of coffee? Please write everything in one line. Here separated to be easier to read:
+
 
 ```
 nohup java -jar $GATK_HOME/GenomeAnalysisTK.jar \
    -T MuTect2 \
    -R $bundle/human_g1k_v37.fasta \
-   -I:tumor sampleid.tumor.RG.realignedtogether.bam \
-   -I:normal sampleid.normal.RG.realignedtogether.bam \
-   --dbsnp $bundle/dbsnp_138.b37.vcf \
-   --cosmic $bundle/b37_cosmic_v54_120711.vcf  \
+   -I:sample.tumor.bam \
+   -I:sample.normal.bam \
    --intervals 17:1000000-9000000  \
+   -normal "SM_tag" (change to appropriate SM tag here)
    -o sampleid.mutect.vcf
 ```
 
 Where:
 
 * ``sampleid`` should be replaced with ``HCC1143`` or ``HCC1954``
-* ``sampleid.normal.RG.realignedtogether.bam`` and ``sampleid.normal.RG.realignedtogether.bam`` are the output files of ``IndelRealigned``.
 
 The output file ``sampleid.mutect.vcf`` will contain all potential SNVs in ``vcf`` format. Have a look and check the different ``FILTERS`` that ``Mutect2`` applies when detecting SNVs (you will be referring to them later). Remember that a ``vcf`` file contains meta information in lines starting with ``##``, a header line starting with ``#CHROM``, and data lines containing the genetic variants. A detailed description of the VCF format can be found [here](http://samtools.github.io/hts-specs/VCFv4.2.pdf).
 
->Q1. What columns do the header line of your ``sampleid.mutect.vcf`` file contain?
-
->Q2. What does it mean that an SNV is part of the dbSNP? How would you identify these SNVs within your VCF file?
-
->Q3. Where in the ``sampleid.mutect.vcf`` file can you find information about the number of reads supporting each allele of specific SNV in a specific sample?
+>Q8. What columns do the header line of your ``sampleid.mutect.vcf`` file contain? (the one starting with #CHROM)
+>Q9. Where in the ``sampleid.mutect.vcf`` file can you find information about the number of reads supporting each allele of specific SNV in a specific sample?
 
 ### Filter the detected mutations
 
@@ -41,7 +38,7 @@ The output file ``sampleid.mutect.vcf`` will contain all potential SNVs in ``vcf
 
 Extract the likely somatic variants from ``sample.mutect.vcf`` calls and save them in a file (``sampleid.mutect.somatic.vcf``):
 
->Q4. How many unfiltered SNVs were detected by ``MuTect2``?
+>Q8. How many unfiltered SNVs were detected by ``MuTect2``?
 
 >Q5. How many SNVs were judged to be somatic?
 
