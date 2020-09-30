@@ -60,9 +60,11 @@ look at the variants:
 
 `more PASS.sampleid.filtered.somatic.vcf`
 
->Q11. What kind of information do you want to add to the file?
+>Q11. Can you see any INDELS detected to be somatic? If so, how many?
 
->Q12. Can you see any INDELS detected to be somatic? If so, how many? 
+>Q12. What kind of information do think would be good to add to the file?
+
+ 
 
 ***
 ### Next: [NGS CG V: Variant annotation and filtering](https://github.com/bcfgothenburg/HT20/wiki/NGS-CG-V:-Variant-annotation-and-filtering)
