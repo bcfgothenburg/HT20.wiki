@@ -36,8 +36,6 @@ $scripts_dir/vcf2freq.py sampleid.final.vcf out.sampleid
 ```
 Where:
 * ``sampleid`` is ``HCC1143`` or ``HCC1954`` and 
-* ``out`` is the root name of the output .pdf file.
-```
 
 
 >Q27. What are the median allele frequencies (approximately) in the different subsamples?
