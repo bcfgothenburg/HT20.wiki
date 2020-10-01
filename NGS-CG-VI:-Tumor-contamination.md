@@ -7,7 +7,7 @@ We have analysed the whole genome (all chromosomes) for the two samples for you 
 
 ### Data
 
-Create symbolic links to the filtered somatic mutations and the filtered somatic mutations annotated with ``Annovar`` input files:
+Create symbolic links to the filtered somatic mutations.
 
 ```
 ln -s $data/wgs/HCC1143.final.vcf HCC1143.final.vcf
@@ -19,9 +19,9 @@ The names of the samples in the ``vcf`` files reflect the fraction of normal and
 
 `grep -v "##" sampleid.final.vcf | head -1`
 
->Q25. How many likely somatic mutations were detected in the two tumor genomes (HCC1143 and HCC1954)? (wc sampled.final.vcf)
+>Q25. How many likely somatic mutations were detected in the two tumor genomes (HCC1143 and HCC1954)? (wc samplid.final.vcf)
 
->Q26. Are our ``TP53`` mutations present across the different fractions of normal and tumor DNA? (use grep position)
+>Q26. Are our ``TP53`` mutations present across the different fractions of normal and tumor DNA? (use grep position from previous)
 
 Now let's look at the distribution of alternative allele frequencies over all detected mutations, and see how it is affected by normal contamination in the tumor sample. In this situation, the alternative allele frequency is defined as:
 
@@ -35,7 +35,7 @@ Use the python script ``vcf2freq.py`` available in ``$scripts_dir`` to plot the 
 $scripts_dir/vcf2freq.py sampleid.final.vcf out.sampleid
 ```
 Where:
-* ``sampleid`` is ``HCC1143`` or ``HCC1954`` and 
+* ``sampleid`` is ``HCC1143`` or ``HCC1954`` 
 
 
 >Q27. What are the median allele frequencies (approximately) in the different subsamples?
