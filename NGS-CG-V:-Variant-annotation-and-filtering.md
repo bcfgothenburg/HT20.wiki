@@ -33,24 +33,27 @@ Where:
 * The path to ``$ANNOVAR_HOME/humandb/`` should be provided in the command since that directory contains all data files used for annotation.
 * -otherinfo keeps information about allele frequencies for the tumor and normal, that was added with the command -withfreq above.
 
-It could be much easier to read the file if you download it to your computer and open it in `excel`. Download the files named
-*.multianno.txt
+It could be much easier to read the file if you download it to your computer and open it in `excel`. `Download the files named
+*.multianno.txt`
 
 For the two samples answer the following questions:
->Q14. How many of filtered somatic variants in your samples are located in exons?
+>Q14. How many of variants in your annotated samples are located in exons?
 
->Q15. How many of the filtered somatic variants are present in the ``Exac03`` database?
+>Q15. How many of the exonic variants are nonsynonymos?
 
->Q16. How many of the filtered somatic variants are present in the ``Cosmic70`` database?
+>Q16. How many of the variants are present in the ``Cosmic70`` database?
 
->Q17. Is any of the filtered somatic variant present in both the ``Cosmic70`` and ``Exac03`` databases? In which genes?
+>Q17. Both samples ``HCC1143`` and ``HCC1954`` should have a non-synonymous somatic mutation(s) in exon(s) of the ``TP53`` gene. At what genomic positions?
 
->Q18. Both samples ``HCC1143`` and ``HCC1954`` should have a non-synonymous somatic mutation(s) in exon(s) of the ``TP53`` gene. Based on the different predictions, would you expect this change to be a damaging to the protein?
+>Q18. Check the column ExAC_ALL for the TP53 mutations. What are the allele frequencies in the Exac database for these mutations?
 
->Q19. How many reads of the ``TP53`` mutations supports the alternative and reference alleles respectively in your sample? 
+>Q19. As you can see you have got several columns with predictions of affect of the variant from several different tools. What does the letter D mean? See if you can find the information here: https://annovar.openbioinformatics.org/en/latest/user-guide/filter/#ljb42-dbnsfp-non-synonymous-variants-annotation 
 
->Q20. Based on the allele frequencies of the ``TP53`` mutations, what fraction of the cells in the tumor sample appear to have this mutation?
+>Q20. How many reads of the ``TP53`` mutations supports the alternative and reference alleles respectively in your sample? 
 
+>Q21. What information is included from the "clinical variants" database about the TP53 mutations?
+
+>Q22. Based on information in the annotated files are there any other mutations then the TP53 variants, that you think deserve attention and more studies to investigate if they are involved in the development of the disease?
 
 
 
