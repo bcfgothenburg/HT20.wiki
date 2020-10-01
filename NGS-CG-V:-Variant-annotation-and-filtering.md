@@ -23,7 +23,6 @@ $ANNOVAR_HOME/table_annovar.pl -buildver hg19 \
    -protocol refGene,exac03,cosmic70,ljb26_all,clinvar_20200316 \
    -operation g,f,f,f,f \
    -nastring . \
-   -otherinfo \
    $ANNOVAR_HOME/humandb/
 ```
 
@@ -31,7 +30,6 @@ Where:
 
 * ``sampleid`` should be replaced with ``HCC1143`` or ``HCC1954``
 * The path to ``$ANNOVAR_HOME/humandb/`` should be provided in the command since that directory contains all data files used for annotation.
-* -otherinfo keeps information about allele frequencies for the tumor and normal, that was added with the command -withfreq above.
 
 It could be much easier to read the file if you download it to your computer and open it in `excel`. `Download the files named
 *.multianno.txt`
@@ -49,11 +47,10 @@ For the two samples answer the following questions:
 
 >Q19. As you can see you have got several columns with predictions of affect of the variant from several different tools. What does the letter D mean? See if you can find the information here: https://annovar.openbioinformatics.org/en/latest/user-guide/filter/#ljb42-dbnsfp-non-synonymous-variants-annotation 
 
->Q20. How many reads of the ``TP53`` mutations supports the alternative and reference alleles respectively in your sample? 
+>Q20. What information is included from the "clinical variants" database about the TP53 mutations?
 
->Q21. What information is included from the "clinical variants" database about the TP53 mutations?
+>Q21. Based on information in the annotated files are there any other mutations then the TP53 variants, that you think deserve attention and more studies to investigate if they are involved in the development of the disease?
 
->Q22. Based on information in the annotated files are there any other mutations then the TP53 variants, that you think deserve attention and more studies to investigate if they are involved in the development of the disease?
 
 
 
