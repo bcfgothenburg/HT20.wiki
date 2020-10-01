@@ -18,13 +18,13 @@ By hoovering the mouse over a mutation or clicking you can see the number of alt
 ```
 grep 'position' sampleid.mutect.somatic.vcf
 ```
->Q7. What are the numbers of the alternative allele? Does the information in the VCF file correspond to what you see in IGV?
+>Q22. What are the numbers of the alternative allele? Does the information in the VCF file correspond to what you see in IGV?
 
->Q. What is the allele frequency of the alternative allele in the tumor sample of the TP53 mutation? 
+>Q23. What is the allele frequency of the alternative allele in the tumor sample of the TP53 mutation? 
 
 Zoom in one or some of the filtered mutations (transparent color in IGV)
 
->Q8. Give examples of what information you can find about why the these filtered mutations were not flagged as PASS! 
+>Q24. Give examples of what information you can find about why the these filtered mutations were not flagged as PASS! 
 
 Now, let's look at the effect of normal contamination.
 ***
