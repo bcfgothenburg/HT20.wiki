@@ -19,7 +19,7 @@ The names of the samples in the ``vcf`` files reflect the fraction of normal and
 
 `grep -v "##" sampleid.final.vcf | head -1`
 
->Q25. How many likely somatic mutations were detected in the two tumor genomes (HCC1143 and HCC1954)? (wc samplid.final.vcf)
+>Q25. How many likely somatic mutations were detected in the two tumor genomes (HCC1143 and HCC1954)? (wc sampleid.final.vcf)
 
 >Q26. Are our ``TP53`` mutations present across the different fractions of normal and tumor DNA? (use grep position from previous)
 
