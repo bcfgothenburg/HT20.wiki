@@ -9,20 +9,22 @@ You should now use ``IGV`` to visualize a few of the somatic mutations. To make 
 * sampleid.tumor.bam 
 * sampleid.tumor.bai 
 
-Open the ``vcf`` file and the tumor and normal ``bam`` files in your local ``IGV``. 
 
-Zoom in and look at the region on ``chr17`` that we have data for. This can be done by pasting ``17:1000000-9000000`` into the ``IGV`` search window and press ``Go``.
+Open IGV on your local computer. 
+Check that the assembly Human hg19 is selected. Then in the menu choose File and "Load from File". Load the tumor and normal bam files and the vcf-file (sampleid.mutect.somatic.vcf), for one sample at the time. You can type TP53 in the search box and then press GO. Identify the position for your candidate TP53 variants. 
 
-Browse around and zoom into one or a few of the somatic mutations. By hoovering the mouse over a mutation you can see the number of alternative alleles in the normal and tumor samples respectively (this is done by hoovering on the row that corresponds to the sampleid.normal and sampleid.tumor respectively). Note down one mutated position and look at the corresponding mutation in the vcf file using this command:
+By hoovering the mouse over a mutation or clicking you can see the number of alternative alleles in the normal and tumor samples respectively (this is done by hoovering on the row that corresponds to the sampleid.normal and sampleid.tumor respectively). Note down the numbers and then look at the corresponding mutation in the vcf file using this command:
 
 ```
 grep 'position' sampleid.mutect.somatic.vcf
 ```
->Q7. Does the information in the VCF file correspond to what you see in IGV?
+>Q7. What are the numbers of the alternative allele? Does the information in the VCF file correspond to what you see in IGV?
 
-Zoom in one or some of the filtered mutations
+>Q. What is the allele frequency of the alternative allele in the tumor sample of the TP53 mutation? 
 
->Q8. Do you agree with MuTect2 in not flagging the mutation(s) as PASS?
+Zoom in one or some of the filtered mutations (transparent color in IGV)
+
+>Q8. Give examples of what information you can find about why the these filtered mutations were not flagged as PASS! 
 
 Now, let's look at the effect of normal contamination.
 ***
