@@ -3,7 +3,7 @@ _Course: HT20 Analysis of next generation sequencing data (SC00204)_
 
 In this part of the exercise we are going to think about how the allele frequency of a mutation affects the analysis. Remember that your sequence data is a mixture of many cells, and that the "allele frequency" in this case is the fraction of cells in your sample that carry the mutation.
 
-We have analysed the whole genome (all chromosomes) for the two samples for you (``HCC1143`` and ``HCC1954``), but in addition to the normal and the tumor we have included four known mixtures of normal and tumor DNA. All 6 samples are present in the same ``vcf`` files. 
+We have analysed the whole genome (all chromosomes) for the two samples for you (``HCC1143`` and ``HCC1954``), and in addition to the normal and the tumor we have included four known mixtures of normal and tumor DNA. All 6 samples are present in the same ``vcf`` files. 
 
 ### Data
 
