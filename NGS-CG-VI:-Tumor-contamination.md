@@ -46,6 +46,8 @@ Where:
 
 >Q20. Do the distributions of alternative allele frequencies in the different samples fit with the proportions of tumor and normal DNA in the samples?
 
+>Q  If the allele frequency of an alternate allele is low, it is harder to detect. Discuss why it could be important to detect the low frequency alleles? and what could be done to increase the power to detect these variants. 
+
 
 ***
 ### Home: [Analysis of next generation sequencing data (SC00024)](https://github.com/bcfgothenburg/HT20/wiki/Analysis-of-next-generation-sequencing-data)
@@ -54,7 +56,6 @@ Where:
 
 ***
 _Revised by Marcela Dávila and Katarina Truvé, 2019._
-
 
 
 
