@@ -24,7 +24,7 @@ grep 'position' sampleid.mutect.somatic.vcf
 
 Zoom in one or some of the filtered mutations (transparent color in IGV)
 
->Q24. Give examples of what information you can find about why the these filtered mutations were not flagged as PASS! 
+>Q24. Give examples of what information you can find about why these filtered mutations were not flagged as PASS! 
 
 Now, let's look at the effect of normal contamination.
 ***
