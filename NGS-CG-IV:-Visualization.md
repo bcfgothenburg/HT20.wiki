@@ -1,13 +1,13 @@
 _Course: HT20 Analysis of next generation sequencing data (SC00204)_
 <hr>
 
-You should now use ``IGV`` to visualize a few of the somatic mutations. To make the visualization in IGV faster, please copy the data files to your local computer and run IGV there. From your a terminal in your local computer, use ``scp <origin> <destination>``, for the following files:
+You should now use ``IGV`` to visualize a few of the somatic mutations. To make the visualization in IGV faster, please copy the data files to your local computer and run IGV there. From a terminal in your local computer, use ``scp <origin> <destination>``, for the following files:
 
 * sampleid.mutect.somatic.vcf 
-* sampleid.normal.RG.realignedtogether.bam 
-* sampleid.normal.RG.realignedtogether.bai 
-* sampleid.tumor.RG.realignedtogether.bam 
-* sampleid.tumor.RG.realignedtogether.bai 
+* sampleid.normal.bam 
+* sampleid.normal.bai 
+* sampleid.tumor.bam 
+* sampleid.tumor.bai 
 
 Open the ``vcf`` file and the tumor and normal ``bam`` files in your local ``IGV``. 
 
