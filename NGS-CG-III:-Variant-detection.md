@@ -16,11 +16,11 @@ The below commands takes ≈ 5  minutes to run. Time for a cup of coffee? Please
 ```
 nohup $GATK_HOME/gatk Mutect2 \
    -R $bundle/human_g1k_v37.fasta \
-   -I:sample.tumor.bam \
-   -I:sample.normal.bam \
+   -I sample.tumor.bam \
+   -I sample.normal.bam \
    --intervals 17:1000000-9000000  \
    -normal "SM_tag" (change to appropriate SM tag here)
-   -o sampleid.mutect.vcf
+   -O sampleid.mutect.vcf
 ```
 
 Where:
