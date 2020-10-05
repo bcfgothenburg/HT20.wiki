@@ -1,7 +1,7 @@
 _Course: HT20 Analysis of next generation sequencing data (SC00204)_
 <hr>
 
-``"MuTect2`` is a somatic variant caller that uses local assembly and realignment to detect SNVs and indels. Mutect2 is based on several probabilistic models for genotyping and filtering that work well with and without a matched normal sample and for all sequencing depths" according to this article: https://www.biorxiv.org/content/biorxiv/early/2019/12/02/861054.full.pdf
+``"Mutect2`` is a somatic variant caller that uses local assembly and realignment to detect SNVs and indels. Mutect2 is based on several probabilistic models for genotyping and filtering that work well with and without a matched normal sample and for all sequencing depths" according to this article: https://www.biorxiv.org/content/biorxiv/early/2019/12/02/861054.full.pdf
 
 To get help and learn about input options, type:
 
