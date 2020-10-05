@@ -6,15 +6,15 @@ _Course: HT20 Analysis of next generation sequencing data (SC00204)_
 To get help and learn about input options, type:
 
 ```
-$GATK_HOME/gatk MuTect2 --help
+$GATK_HOME/gatk Mutect2 --help
 ```
 
-You should run ``MuTect2`` with the following options, and use ``nohup`` to run it in the background:
+You should run ``Mutect2`` with the following options, and use ``nohup`` to run it in the background:
 The below commands takes ≈ 5  minutes to run. Time for a cup of coffee? Please write everything in one line. Here separated to be easier to read:
 
 
 ```
-nohup $GATK_HOME/gatk MuTect2 \
+nohup $GATK_HOME/gatk Mutect2 \
    -R $bundle/human_g1k_v37.fasta \
    -I:sample.tumor.bam \
    -I:sample.normal.bam \
@@ -35,7 +35,7 @@ The output file ``sampleid.mutect.vcf`` will contain all potential SNVs in ``vcf
 
 ### Filter the detected mutations
 
-Now you have to make a second step and filter the variants. ``MuTect2`` filters to remove false positives such as likely sequencing errors, and the germline variants of the sample. Potential somatic SNVs will be detected and annotated as ``PASS``.
+Now you have to make a second step and filter the variants. ``Mutect2`` filters to remove false positives such as likely sequencing errors, and the germline variants of the sample. Potential somatic SNVs will be detected and annotated as ``PASS``.
 
 ```
 gatk --java-options "-Xmx4g" FilterMutectCalls 
@@ -48,7 +48,7 @@ gatk --java-options "-Xmx4g" FilterMutectCalls
 Note gatk can be run one both zipped and unzipped files.
 If you ran on zipped files, now gunzip before proceeding.
 
->Q10. How many unfiltered SNVs were detected by ``MuTect2``? (wc sampleid.filtered.somatic.vcf)
+>Q10. How many unfiltered SNVs were detected by ``Mutect2``? (wc sampleid.filtered.somatic.vcf)
 
 Extract the likely somatic variants from ``sampleid.filtered.somatic.vcf`` calls and save them in a file. 
 
