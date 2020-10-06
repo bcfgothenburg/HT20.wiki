@@ -36,7 +36,7 @@ Now you have to make a second step and filter the variants. ``Mutect2`` filters 
 
 ```
 $GATK_HOME/gatk --java-options "-Xmx4g" FilterMutectCalls 
--V sampleid.somatic.vcf.gz 
+-V sampleid.somatic.vcf 
 -O sampleid.filtered.somatic.vcf 
 -R $bundle/human_g1k_v37.fasta
 ```
