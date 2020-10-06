@@ -24,7 +24,6 @@ nohup $GATK_HOME/gatk Mutect2 \
 Where:
 
 * ``sampleid`` and `sample` should be replaced with ``HCC1143`` or ``HCC1954``
-* ``Note gatk can be run one both zipped and unzipped files. ``
 
 >Q8. What columns do the header line of your ``sampleid.somatic.vcf`` file contain? (the one starting with #CHROM)
 
