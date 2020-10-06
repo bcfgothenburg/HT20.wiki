@@ -35,7 +35,7 @@ PICARD_HOME=$bin
 chr11_ref=/home/teacher4/db/chr11.fa
 TRIMGALORE_HOME=$bin/TrimGalore-0.6.4
 BWAMEM2_HOME=$bin/bwa-mem2-2.0pre1_x64-linux
-GATK_HOME=$bin/GATK_3.5
+GATK_HOME=$bin/gatk-4.1.8.1
 ANNOVAR_HOME=$bin/annovar_2018
 MULTIQC_HOME=$bin
 ```
