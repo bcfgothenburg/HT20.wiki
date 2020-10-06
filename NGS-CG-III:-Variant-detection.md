@@ -8,10 +8,8 @@ To get help and learn about input options, type:
 ```
 $GATK_HOME/gatk Mutect2 --help
 ```
-
 You should run ``Mutect2`` with the following options, and use ``nohup`` to run it in the background:
 The below commands takes ≈ 5  minutes to run. Time for a cup of coffee? Please write everything in one line. Here separated to be easier to read:
-
 
 ```
 nohup $GATK_HOME/gatk Mutect2 \
@@ -44,7 +42,7 @@ $GATK_HOME/gatk --java-options "-Xmx4g" FilterMutectCalls
 ```
 * ``sampleid`` should be replaced with ``HCC1143`` or ``HCC1954``
 
-The output file ``sampleid.somatic.vcf`` will contain all potential SNVs in ``vcf`` format. Have a look and check the different ``FILTERS`` that ``Mutect2`` applies when detecting SNVs (you will be referring to them later). Remember that a ``vcf`` file contains meta information in lines starting with ``##``, a header line starting with ``#CHROM``, and data lines containing the genetic variants. A detailed description of the VCF format can be found [here](http://samtools.github.io/hts-specs/VCFv4.2.pdf).
+The output file ``sampleid.filtered.somatic.vcf`` will contain all potential SNVs in ``vcf`` format. Have a look and check the different ``FILTERS`` that ``Mutect2`` applies when detecting somatic SNVs. Remember that a ``vcf`` file contains meta information in lines starting with ``##``, a header line starting with ``#CHROM``, and data lines containing the genetic variants. A detailed description of the VCF format can be found [here](http://samtools.github.io/hts-specs/VCFv4.2.pdf).
 
 >Q10. How many unfiltered SNVs were detected by ``Mutect2``? (wc sampleid.filtered.somatic.vcf)
 
