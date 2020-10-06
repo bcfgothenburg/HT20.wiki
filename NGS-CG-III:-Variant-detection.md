@@ -20,33 +20,31 @@ nohup $GATK_HOME/gatk Mutect2 \
    -I sample.normal.bam \
    --intervals 17:1000000-9000000  \
    -normal "SM_tag" (change to appropriate SM tag here)
-   -O sampleid.mutect.vcf
+   -O sampleid.somatic.vcf 
 ```
 
 Where:
 
 * ``sampleid`` and `sample` should be replaced with ``HCC1143`` or ``HCC1954``
+* ``Note gatk can be run one both zipped and unzipped files. ``
 
-The output file ``sampleid.mutect.vcf`` will contain all potential SNVs in ``vcf`` format. Have a look and check the different ``FILTERS`` that ``Mutect2`` applies when detecting SNVs (you will be referring to them later). Remember that a ``vcf`` file contains meta information in lines starting with ``##``, a header line starting with ``#CHROM``, and data lines containing the genetic variants. A detailed description of the VCF format can be found [here](http://samtools.github.io/hts-specs/VCFv4.2.pdf).
+>Q8. What columns do the header line of your ``sampleid.somatic.vcf`` file contain? (the one starting with #CHROM)
 
->Q8. What columns do the header line of your ``sampleid.mutect.vcf`` file contain? (the one starting with #CHROM)
-
->Q9. Where in the ``sampleid.mutect.vcf`` file can you find information about the number of reads supporting each allele of specific SNV in a specific sample?
+>Q9. Where in the ``sampleid.somatic.vcf`` file can you find information about the number of reads supporting each allele of specific SNV in a specific sample?
 
 ### Filter the detected mutations
 
 Now you have to make a second step and filter the variants. ``Mutect2`` filters to remove false positives such as likely sequencing errors, and the germline variants of the sample. Potential somatic SNVs will be detected and annotated as ``PASS``.
 
 ```
-gatk --java-options "-Xmx4g" FilterMutectCalls 
+$GATK_HOME/gatk --java-options "-Xmx4g" FilterMutectCalls 
 -V sampleid.somatic.vcf.gz 
--O sampleid.filtered.somatic.vcf.gz 
+-O sampleid.filtered.somatic.vcf 
 -R $bundle/human_g1k_v37.fasta
 ```
 * ``sampleid`` should be replaced with ``HCC1143`` or ``HCC1954``
 
-Note gatk can be run one both zipped and unzipped files.
-If you ran on zipped files, now gunzip before proceeding.
+The output file ``sampleid.somatic.vcf`` will contain all potential SNVs in ``vcf`` format. Have a look and check the different ``FILTERS`` that ``Mutect2`` applies when detecting SNVs (you will be referring to them later). Remember that a ``vcf`` file contains meta information in lines starting with ``##``, a header line starting with ``#CHROM``, and data lines containing the genetic variants. A detailed description of the VCF format can be found [here](http://samtools.github.io/hts-specs/VCFv4.2.pdf).
 
 >Q10. How many unfiltered SNVs were detected by ``Mutect2``? (wc sampleid.filtered.somatic.vcf)
 
