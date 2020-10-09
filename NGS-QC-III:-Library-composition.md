@@ -33,14 +33,14 @@ Create a directory called ``db``, follow the following steps within that directo
 
 Now that we have all the data needed, we need to tell ``fastq_screen`` where it can find the indexes. Copy the ``fastq_screen.conf.example`` from ``/home/teacher3/doctos``. Have a look and modify the following:
 
-* Set the ``BOWTIE2`` line to ``/home/marcela/bin/bowtie2-2.3.5.1-linux-x86_64/bowtie2``, uncomment the line
+* Locate the ``BOWTIE2`` line and correct the path. You can find out the ``bowtie2`` path by ``echo $BOWTIE2``. Uncomment the line
 * Set the ``THREADS 8`` line  to ``1``, though this make things quicker, we may overload the server!
-* Set the ``DATABASE Human`` to: see [table](https://docs.google.com/spreadsheets/d/14fhvwTuoLlJ3kkyyTQUgOBhed9Ugzh8COOuXxisKGu8/edit?usp=sharing), uncomment the line
-* Set the ``DATABASE Mouse`` to: see [table](https://docs.google.com/spreadsheets/d/14fhvwTuoLlJ3kkyyTQUgOBhed9Ugzh8COOuXxisKGu8/edit?usp=sharing), uncomment the line
+* Set the ``DATABASE Human`` to ``/home/erik/iGenomes/Homo_sapiens/UCSC/hg19/Sequence/Bowtie2Index/genome``, uncomment the line
+* Set the ``DATABASE Mouse`` to ``	/home/erik/iGenomes/Mus_musculus/UCSC/mm9/Sequence/Bowtie2Index/genome, uncomment the line
 * Set the ``DATABASE PhiX`` to ``/your_home_directory/db/PhiX/Illumina/RTA/Sequence/Bowtie2Index/genome``, uncomment the line
 * Add a new line for Leishmania so it looks like: 
 
-  ``DATABASE<tab>Leishmania<tab>/your_home_directory/db/Leishmania_infantum_jpcm5.ASM287v2.dna.toplevel.fa``
+  ``DATABASE<tab>Leishmania<tab>/your_home_directory/db/Leishmania_infantum_gca_900500625.LINF.dna.toplevel.fa``
 
 Create a directory called ``FastQScreen`` and run ``$FASTQSCREEN_HOME/fastq_screen``, selecting the flags you think are important. Don't forget to use ``bowtie2`` as aligner.
 
