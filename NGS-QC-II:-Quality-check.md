@@ -9,7 +9,7 @@ report.
 
 Create a directory called ``Fastq``
 
-Within this directory, create a soft link to the samples you will be analyzing. Soft links are a special type of files that serve as a reference to another file or directory, this will avoid having several copies of the same data, saving space. Just have in mind that some programs do not work with soft links:
+Within this directory, create a soft link to the samples you will be analyzing. The data is under ``/home/teacher3/Fastq``. Soft links are a special type of files that serve as a reference to another file or directory, this will avoid having several copies of the same data, saving space. Just have in mind that some programs do not work with soft links:
 
 ```
 ln -s file1 link1
