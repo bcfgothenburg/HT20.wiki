@@ -21,11 +21,11 @@ Set the environment by opening your .bashrc file in a text editor. Then copy the
 
 ```
 chr11_ref=$bin/../db/chr11.fa
-BWAMEM2_HOME=$bin/bwa-mem2-2.0pre1_x64-linux
+BWAMEM2_HOME=$bin/bwa-mem2
 SAMTOOLS_HOME=$bin/samtools-1.9/bin
 BOWTIE2_HOME=/usr/bin
 TOPHAT2_HOME=$bin/tophat-2.1.1.Linux_x86_64
-STAR_HOME=$bin/STAR-2.7.2b/source
+STAR_HOME=$bin/STAR-2.7.6a/source
 PICARD_HOME=$bin
 MULTIQC_HOME=/usr/local/bin
 ```
