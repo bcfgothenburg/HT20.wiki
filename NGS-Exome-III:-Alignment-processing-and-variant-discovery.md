@@ -21,16 +21,10 @@ For the variant calling we will use the ``HaplotypeCaller``, which is an SNP/ind
 caller that uses a Bayesian genotype likelihood model to estimate simultaneously
 the most likely genotypes and allele frequency in a population of N samples.
 
-Use ``$GATK_HOME/GenomeAnalysisTK.jar`` with these flags (besides the required ones): 
-
-* -T HaplotypeCaller
-* -R $chr11_ref
-* --max_alternate_alleles 1
-
-
+Use ``$GATK_HOME/gatk HaplotypeCaller`` with ``--reference $chr11_ref`` (besides the required ones).
 
 ```
-java -jar $GATK_HOME/GenomeAnalysisTK.jar -T HaplotypeCaller -h
+java -jar $GATK_HOME/gatk HaplotypeCaller -h
 ```
 
 Inspect the VCF  file you just created and get familiar with its information.
@@ -39,10 +33,10 @@ Inspect the VCF  file you just created and get familiar with its information.
 How many SNPs do you have in each sample? Are there any
 insertions/deletions?
 
-Let's convert the VCF file into a tab delimited file. Use ``-T VariantsToTable`` from ``$GATK_HOME/GenomeAnalysisTK.jar`` and add the following Filters:
+Let's convert the VCF file into a tab delimited file. Use ``VariantsToTable`` from ``$GATK_HOME/gatk``. Add the following Filters:
 
 ```
--F CHROM -F POS -F ID -F REF -F ALT -F QUAL -F FILTER -GF AC -GF GT -GF AD -GF DP
+--fields CHROM --fields POS --fields ID --fields REF --fields ALT --fields QUAL --fields FILTER --genotype-fields AC --genotype-fields GT --genotype-fields AD --genotype-fields DP 
 ```
 
 We will use this file later. Have a look and understand the output.
@@ -51,15 +45,13 @@ SNP-callers emit a number of false-positive mutations, as any prediction program
 detected and rejected by various statistical tests. Filtering or flagging the variant calls
 in the VCF file is a useful step to detect such false-positives. For this run GATK's ``VariantFiltration`` using only this filtering expression:
 
-* --filterExpression "DP < 10.0" --filterName "LowDP" 
-
+```
+--filter-expression "DP < 10.0" --filter-name "LowDP" 
+```
 These are hard filters that are applied when a variant callset is too small or when training sets are not available. Try to understand the filtering done above. You may find some info at the
 beginning of the VCF file.
 
 >Q. How many variants have passed our filtering criteria for both files?
-
-
-
 
 ***
 ### Next: [Exome IV: Variant annotation and filtering](https://github.com/bcfgothenburg/HT20/wiki/NGS-Exome-IV:-Variant-annotation-and-filtering)
