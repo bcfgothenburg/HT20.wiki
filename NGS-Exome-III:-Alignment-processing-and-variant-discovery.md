@@ -21,7 +21,7 @@ For the variant calling we will use the ``HaplotypeCaller``, which is an SNP/ind
 caller that uses a Bayesian genotype likelihood model to estimate simultaneously
 the most likely genotypes and allele frequency in a population of N samples.
 
-Use ``$GATK_HOME/gatk HaplotypeCaller`` with ``--reference $chr11_ref`` (besides the required ones).
+Use ``$GATK_HOME/gatk HaplotypeCaller`` with ``--reference $chr11_ref`` and `` --max-alternate-alleles 1`` (besides the required ones).
 
 ```
 java -jar $GATK_HOME/gatk HaplotypeCaller -h
