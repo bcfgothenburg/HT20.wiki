@@ -38,7 +38,7 @@ Now look at the top rows and not just the @RG rows.
 
 Before we continue, we need to create index files for all four bam files:
 
-`$bin/samtools-1.9/samtools/index sample.tumor.bam`
+`$bin/samtools-1.9/samtools index sample.tumor.bam`
 
 Check that you have created index files in your library:
 
