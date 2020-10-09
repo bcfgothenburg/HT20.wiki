@@ -3,7 +3,7 @@ _Course: HT20 Analysis of next generation sequencing data (SC00204)_
 
 You should now use ``IGV`` to visualize a few of the somatic mutations. To make the visualization in IGV faster, please copy the data files to your local computer and run IGV there. From a terminal in your local computer, use ``scp <origin> <destination>``, for the following files:
 
-* sampleid.mutect.somatic.vcf 
+* sampleid.filtered.somatic.vcf
 * sampleid.normal.bam 
 * sampleid.normal.bai 
 * sampleid.tumor.bam 
@@ -16,7 +16,7 @@ Check that the assembly Human hg19 is selected. Then in the menu choose File and
 By hoovering the mouse over a mutation or clicking you can see the number of alternative alleles in the normal and tumor samples respectively (this is done by hoovering on the row that corresponds to the sampleid.normal and sampleid.tumor respectively). Note down the numbers and then look at the corresponding mutation in the vcf file using this command:
 
 ```
-grep 'position' sampleid.mutect.somatic.vcf
+grep 'position' sampleid.filtered.somatic.vcf
 ```
 >Q22. What are the numbers of the alternative allele? Does the information in the VCF file correspond to what you see in IGV?
 
