@@ -10,7 +10,7 @@ There are several protocols to follow in order to leave only good quality reads.
 
 Let's run some of them trying to use the same options (whenever possible).
 
-Fill in the [table](https://docs.google.com/spreadsheets/d/14fhvwTuoLlJ3kkyyTQUgOBhed9Ugzh8COOuXxisKGu8/edit#gid=0) so you can make a comparison of methods. And don't forget to create ``FastQC`` plots, to evaluate if the filtering had an impact on the quality of the sample.
+Don't forget to create ``FastQC`` plots, to evaluate if the filtering had an impact on the quality of the sample.
 
 ## [FastX](http://hannonlab.cshl.edu/fastx_toolkit/) 
 
