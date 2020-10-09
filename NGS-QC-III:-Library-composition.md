@@ -20,11 +20,11 @@ Create a directory called ``db``, follow the following steps within that directo
 
 * Leishmania 
   
-  1. [Ensembl](http://protists.ensembl.org/Leishmania_infantum_jpcm5/Info/Index) is a huge source for genomic data (among others).
+  1. [Ensembl](https://protists.ensembl.org/index.html) is a huge source for genomic data (among others).
 
-  1. Find your way to the Leishmania infantum JPCM5 webpage in Ensembl
+  1. Find your way to the Leishmania infantum webpage in Ensembl
 
-  1. Download ``Leishmania_infantum_jpcm5.ASM287v2.dna.toplevel.fa.gz`` which contains all chromosomes for this protist with ``wget webaddress``
+  1. Download ``Leishmania_infantum_gca_900500625.LINF.dna.toplevel.fa.gz`` which contains all chromosomes for this protist. Use ``wget webaddress``
 
   1. Build the bowtie2 index using ``$BOWTIE2_HOME/bowtie2-build -h``
 
