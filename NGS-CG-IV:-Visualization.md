@@ -22,9 +22,9 @@ grep 'position' sampleid.filtered.somatic.vcf
 
 >Q23. What is the allele frequency of the alternative allele in the tumor sample of the TP53 mutation? 
 
-Zoom in one or some of the filtered mutations (transparent color in IGV)
+Zoom in one or some of the filtered mutations (transparent color in IGV). Click on it. Read the tag why it was filtered out.
 
->Q24. Give examples of what information you can find about why these filtered mutations were not flagged as PASS! 
+>Q24. Give examples of what reasons you can find why these filtered mutations were not flagged as PASS! 
 
 Now, let's look at the effect of normal contamination.
 ***
