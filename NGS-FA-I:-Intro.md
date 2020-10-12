@@ -3,7 +3,7 @@ _Course: HT20 Analysis of next generation sequencing data (SC00204)_
 
 **The purpose of this exercise is to introduce you to a selection of R packages that aid in the analysis of functional annotation, focusing on gene ontology and kegg pathways.**
 
->Your task is to run different packages (goProfiles, topGO, pathview, gage, ReactomePA and clusterProfiler) and understand how the different algorithms work. <br><br>Write a report where you shortly describe the differences/advantages/drawbacks of each package/algorithm, including some visualization. Justify your preference towards any of the tools. 
+>Your task is to run different packages (goProfiles, topGO, pathview, gage, ReactomePA and clusterProfiler) and understand how the different algorithms work. <br><br>Write a report where you shortly describe the differences/advantages/drawbacks of each package/algorithm, including some visualization. Justify your preference towards any of the tools. **See CANVAS for more detailed information.**
 
 >>Answers to marked questions with a 'Q', are for you to explore different output files, you do not need to include them in the report.
 
