@@ -3,7 +3,7 @@ _Course: HT20 Analysis of next generation sequencing data (SC00204)_
 
 **The purpose of this exercise is to introduce you to some common aligners and understand that you should be familiar with the data to be analyzed in order to pick the right tool.**
 
->Your task is to run different tools for mapping sequencing data (BWA, Bowtie2, TopHat and STAR) generate some statistics (samtools, picard) and visualize the alignments using IGV. <br><br>Write a report where you shortly describe the differences/advantages/drawbacks of the different tools. Justify any preference towards any of the tools.
+>Your task is to run different tools for mapping sequencing data (BWA, Bowtie2, TopHat and STAR) generate some statistics (samtools, picard) and visualize the alignments using IGV. <br><br>Write a report where you focus on the differences/advantages/drawbacks of the different tools used in QC and Mapping. Discuss any preferences towards any of the tools. **See CANVAS for more detailed information.**
 
 >>Answers to marked questions with a 'Q', are for you to explore different output files, you do not need to include them in the report
 
