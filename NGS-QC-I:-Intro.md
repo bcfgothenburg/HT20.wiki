@@ -4,9 +4,7 @@ _Course: HT20 Analysis of next generation sequencing data (SC00204)_
 **The purpose of this exercise is to introduce you to common tools to 
 asses the quality of sequencing data and filter it according.**
 
->Your task is to run different tools for quality control (FastQC, FastQ Screen and multiQC) and filtering (FASTX Toolkit, Trim Galore! and PRINSEQ) of sequencing data. 
-
-<br><br>Write a report where you focus on the differences/advantages/drawbacks of the different tools used in QC and Mapping. Discuss any preferences towards any of the tools. See CANVAS for more detailed information.
+>Your task is to run different tools for quality control (FastQC, FastQ Screen and multiQC) and filtering (FASTX Toolkit, Trim Galore! and PRINSEQ) of sequencing data. <br><br>Write a report where you focus on the differences/advantages/drawbacks of the different tools used in QC and Mapping. Discuss any preferences towards any of the tools. **See CANVAS for more detailed information.**
 
 >>Answers to marked questions with a 'Q', are for you to explore different output files, you do not need to include them in the report.
 
