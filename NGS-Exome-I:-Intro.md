@@ -3,7 +3,7 @@ _Course: HT20 Analysis-of-next-generation-sequencing-data (SC00204)_
 
 **The purpose of this exercise for you to become familiar with the workflow used to analyze targeted sequencing data.**
 
->Your task is to identify possible disease causing mutation for a patient with Alpers syndrome. <br><br>Write a report where you shortly describe the different steps taken to identify the mutations, include details you may consider important. At the end of the report, list your candidate genes and outline how you ended up with such list.
+>Your task is to identify possible disease causing mutation for a patient with Alpers syndrome. <br><br>Write a report where you identify possible disease causing mutation for a patient with Alpers syndrome. Include a list of disease causing mutations. **See CANVAS for more detailed information.**
 
 >>Answers to marked questions with a 'Q', are for you to explore different output files, you do not need to include them in the report
 
