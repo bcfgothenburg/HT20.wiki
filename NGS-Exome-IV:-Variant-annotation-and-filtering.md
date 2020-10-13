@@ -13,7 +13,7 @@ Then we annotate the positions with the use of several databases. This is a tric
 ```
 $table_annovar.pl <your_variant_file> $humandb \
    -buildver hg19 \
-   -protocol dbsnp_137_chr11_gatk,refGene,ljb2_all,1000g2012apr_all,cosmic65 \
+   -protocol dbsnp_137_chr11_gatk,refGene,ljb2_all,1000g2012apr_all,clinvar_20200316 \
    -operation f,g,f,f,f \
    -outfile <your_output_file> \
    --nastring - \
