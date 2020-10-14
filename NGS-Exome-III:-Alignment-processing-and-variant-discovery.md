@@ -13,6 +13,56 @@ Generate some metrics for the most recent BAM files from both samples either wit
 
 >Q. How many duplicates do the samples have? Which sample has more sequencing reads?
 
+## Base Quality Score Recalibration (BQSR)
+
+This pre-processing step detects systematic errors made by the sequencing machine when it estimates the accuracy of each base call. Most of the short variant calling tools rely on the base quality score, so it is important to correct these systematic technical errors.
+
+First, we will produce a recalibration file from our input data using the ``BaseRecalibrator`` tool and then we will use it to adjust the base quality scores based using the ``ApplyBQSR`` tool.
+
+So, for the recalibration. If you run:
+
+```
+$GATK_HOME/gatk BaseRecalibrator -h
+```
+You will read that there are four required arguments:
+
+```
+--input           BAM/SAM/CRAM file containing reads  This argument must be specified at least once.            
+--known-sites     One or more databases of known polymorphic sites used to exclude regions around known
+                  polymorphisms from analysis.  This argument must be specified at least once. 
+--output          The output recalibration table file to create.
+--reference       Reference sequence file.
+```
+
+We have the ``--input``, which is our resulting ``BAM`` file after marking the duplicates. Our ``--reference`` is ``$chr11_ref`` and we can just set ``--output`` to ``AS_2.table``. 
+
+The ``--known-sites`` are known SNPs, regions that will be masked out to avoid counting real variants as errors. ``$dbsnp_138`` is a ``VCF`` file containing all SNPs from dbSNP (version 138). To speed up the processing time, generate a file containing only SNPs from ``chr11``, keeping the header of the VCF file. Once you have the file, index it using ``$GATK_HOME/gatk IndexFeatureFile``.
+
+Finally run ``$GATK_HOME/gatk BaseRecalibrator``, name your output ``AS_2.bwa.sort.fix.mkdup.recal.bam``. 
+
+Now let's correct the scores of the sample by running:
+
+```
+$GATK_HOME/gatk ApplyBQSR -h
+```
+
+To visualize if this process helped our sample, run ``$GATK_HOME/gatk BaseRecalibrator`` again, but now using the resulting ``BAM`` file from the ``ApplyBQSR`` step. Name the output table as ``AS_2_after.table``
+
+Then, generate some graphs by running:
+
+```
+$GATK_HOME/gatk AnalyzeCovariates -h
+``` 
+
+Use ``--before-report-file`` with the original ``AS_2.table`` and ``--after-report-file`` with the ``AS_2_after.table``.
+
+_Note: since this program uses R, it may be that some libraries are missing. If this is the case, at the prompt, type ``R`` and install the following libraries: <br><br>
+ install.packages("gsalib")<br>
+ install.packages("gplots")<br><br>
+once installed, type ``quit`` to leave ``R``_
+
+>Q. Did the BQSR help? Have a look at the ``pdf`` files generated
+
 ## Variant discovery
 
 The Genome Analysis Toolkit or [GATK](https://software.broadinstitute.org/gatk/) is a software package developed to analyze
@@ -24,7 +74,7 @@ the most likely genotypes and allele frequency in a population of N samples.
 Use ``$GATK_HOME/gatk HaplotypeCaller`` with ``--reference $chr11_ref`` and `` --max-alternate-alleles 1`` (besides the required ones).
 
 ```
-java -jar $GATK_HOME/gatk HaplotypeCaller -h
+$GATK_HOME/gatk HaplotypeCaller -h
 ```
 
 Inspect the VCF  file you just created and get familiar with its information.
@@ -59,4 +109,4 @@ beginning of the VCF file.
 ### Previous: [Exome II: QC, filtering and mapping](https://github.com/bcfgothenburg/HT20/wiki/NGS-Exome-II:-QC,-filtering-and-mapping)
 
 ***
-_Developed by Marcela Dávila, 2017._
+_Developed by Marcela Dávila, 2017. Revised by Marcela Davila, 2020_
