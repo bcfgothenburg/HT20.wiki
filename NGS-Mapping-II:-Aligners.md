@@ -92,7 +92,7 @@ Remember that you can use ``$MULTIQC_HOME/multiqc`` if you want to compile all t
 
 
 ***
-### Next: [Mapping III: Visualization](https://github.com/bcfgothenburg/HT20/wiki/NGS-Mapping-III:-Visualization)
+### Next: [Mapping III: Visualization](https://github.com/bcfgothenburg/HT20/wiki/NGS-Mapping-III:-Visualization) (Optional)
 ### Previous: [Mapping I: Intro](https://github.com/bcfgothenburg/HT20/wiki/NGs-Mapping-I:-Intro)
 ***
 _Developed by Marcela Dávila, 2017._
