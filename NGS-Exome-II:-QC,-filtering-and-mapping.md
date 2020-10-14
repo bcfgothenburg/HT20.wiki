@@ -46,7 +46,7 @@ Since the data was from a targeted approach, let's inspect the on-target coverag
 
 ```
 time java -Xmx16g -jar  /apps/bio/apps/gatk/3.5/GenomeAnalysisTK.jar -T DepthOfCoverage \
-   -I AS_2.bwa.sort.fix.mkdup.bam \
+   -I AS_2.bwa.sort.fix.bam \
    -R chr11.fa \
    -o AS_2 \
    -L chr11.exon.intervals \
