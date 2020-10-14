@@ -33,6 +33,7 @@ Set the environment by adding the following paths to your ``.bashrc`` file:
 SAMTOOLS_HOME=$bin/samtools-1.9/bin
 PICARD_HOME=$bin
 chr11_ref=/home/teacher4/db/chr11.fa
+dbsnp_138=/home/teacher4/db/dbsnp_138.b37.vcf 
 TRIMGALORE_HOME=$bin/TrimGalore-0.6.4
 BWAMEM2_HOME=$bin/bwa-mem2-2.0pre1_x64-linux
 GATK_HOME=$bin/gatk-4.1.8.1
