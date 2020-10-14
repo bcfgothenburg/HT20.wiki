@@ -40,6 +40,41 @@ $SAMTOOLS_HOME/samtools index Alignment/AS_2.bwa.sort.fix.bam
 ```
 >Q. What is the mapping rate in the sample? Is it really sequencing data from chr11?. Use ``$SAMTOOLS_HOME/samtools`` or ``$PICARD_HOME/picard.jar`` 
 
+## On-target coverage
+
+Since the data was from a targeted approach, let's inspect the on-target coverage plots. ``GATK``'s ``DepthOfCoverage`` can help us in this task, however, in the current version (4.1.8.1) the tool is still in its BETA version, so using a previous version (3.5) **(DON'T RUN!)**:
+
+```
+time java -Xmx16g -jar  /apps/bio/apps/gatk/3.5/GenomeAnalysisTK.jar -T DepthOfCoverage \
+   -I AS_2.bwa.sort.fix.mkdup.bam \
+   -R chr11.fa \
+   -o AS_2 \
+   -L chr11.exon.intervals \
+   --summaryCoverageThreshold 10 --summaryCoverageThreshold 30 --summaryCoverageThreshold 50 
+```
+
+Several files are generated, have a look at ``*.sample.summary`` files. 
+
+>Q. What is the mean coverage per sample? Do you think it is enough sequencing?
+
+Now, have a look a the ``*.sample_interval_summary`` files. The coverage of each targeted region (exons) is displayed at different depths (last seven columns).
+
+>Q. For each sample, which exon (if any) is 100% covered more than 300 times? What percentage of the exons are covered at least 50 times? 
+  
+The ``*.sample_cumulative_coverage_proportions`` files have two rows (really long rows!). Showing the first five columns:
+
+```
+        gte_0   gte_1   gte_2   gte_3
+AS_ctrl 1.00    0.96    0.94    0.93
+```
+
+We can see that the first row, indicates the coverage while the second row shows the aggregated proportion of the regions with >= of the corresponding coverage. In other words, ``gte_0 - 1.00`` tells us that 100% of the regions are covered cero or more times; ``gte10 - 0.96`` tells us that 96% of the regions are covered one or more times; and so on. 
+
+To better understand this data, make a plot with this information. Plot the first row (log x-axis) versus the second row (y-axis). Label the x-axis as "Depth" and the y-axis as "% On-target". You can use R, or excel to do the plotting.
+
+>Q. Looking at the plots, do we need to be worried about under-sequencing?
+
+
 
 
 ***
@@ -49,4 +84,4 @@ $SAMTOOLS_HOME/samtools index Alignment/AS_2.bwa.sort.fix.bam
 
 ***
 
-_Developed by Marcela Dávila, 2017._
+_Developed by Marcela Dávila, 2017. Revised by Marcela Davila, 2020_
