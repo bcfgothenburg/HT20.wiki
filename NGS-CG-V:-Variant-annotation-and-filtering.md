@@ -47,7 +47,7 @@ For the two samples answer the following questions:
 
 >Q19. As you can see you have got several columns with predictions of affect of the variant from several different tools. What does the letter D mean? See if you can find the information here: https://annovar.openbioinformatics.org/en/latest/user-guide/filter/#ljb42-dbnsfp-non-synonymous-variants-annotation 
 
->Q20. What information is there from the clinical variants database ClinVar about the TP53 mutations?
+>Q20. Check the columns with ClinVar information. What information is there from this clinical variants database (ClinVar) about the TP53 mutations?
 
 >Q21. Based on information in the annotated files are there any other mutations then the TP53 variants, that you think deserve attention and more studies to investigate if they are involved in the development of the disease?
 
