@@ -33,10 +33,10 @@ Create a directory called ``db``, follow the following steps within that directo
 
 Now that we have all the data needed, we need to tell ``fastq_screen`` where it can find the indexes. Copy the ``fastq_screen.conf.example`` from ``/home/teacher3/doctos``. Have a look and modify the following:
 
-* Locate the ``BOWTIE2`` line and correct the path. You can find out the ``bowtie2`` path by ``echo $BOWTIE2``. Uncomment the line
+* Locate the ``BOWTIE2`` line and correct the path. You can find out the ``bowtie2`` path by ``echo $BOWTIE2_HOME``. Uncomment the line
 * Set the ``THREADS 8`` line  to ``1``, though this make things quicker, we may overload the server!
 * Set the ``DATABASE Human`` to ``/home/erik/iGenomes/Homo_sapiens/UCSC/hg19/Sequence/Bowtie2Index/genome``, uncomment the line
-* Set the ``DATABASE Mouse`` to ``	/home/erik/iGenomes/Mus_musculus/UCSC/mm9/Sequence/Bowtie2Index/genome, uncomment the line
+* Set the ``DATABASE Mouse`` to ``/home/erik/iGenomes/Mus_musculus/UCSC/mm9/Sequence/Bowtie2Index/genome``, uncomment the line
 * Set the ``DATABASE PhiX`` to ``/your_home_directory/db/PhiX/Illumina/RTA/Sequence/Bowtie2Index/genome``, uncomment the line
 * Add a new line for Leishmania so it looks like: 
 
