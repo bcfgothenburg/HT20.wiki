@@ -29,7 +29,7 @@ Set the environment by opening your ``.bashrc`` file in a text editor. Then copy
 ```
 FASTQC_HOME=$bin/FastQC
 MULTIQC_HOME=$bin
-BOWTIE2_HOME=/bin/usr
+BOWTIE2_HOME=/usr/bin
 FASTQSCREEN_HOME=$bin/fastq_screen_v0.14.0
 FASTX_HOME=$bin/fastx_toolkit_0.0.13
 CUTADAPT_HOME=$bin/../.local/bin
