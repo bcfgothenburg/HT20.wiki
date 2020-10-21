@@ -25,7 +25,7 @@ Run ``$BWAMEM2_HOME/bwa-mem2 index`` to create the index of our reference:``chr2
 
 Then use ``$BWAMEM2_HOME/$bwa-mem2 mem`` to do the mapping, using the flags you consider important. 
 
-You will get a BAM file as an output. Once you have the BAM file we need to sort it and index it. To do these manipulations we can use [``samtools``](http://samtools.sourceforge.net/). To have an overview of the different tools you can use, type:
+You will get a SAM file as an output. Convert it into BAM, sort it and index it. To do these manipulations we can use [``samtools``](http://samtools.sourceforge.net/). To have an overview of the different tools you can use, type:
 
 ```
 $SAMTOOLS_HOME/samtools 
