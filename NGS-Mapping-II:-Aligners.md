@@ -31,7 +31,7 @@ You will get a SAM file as an output. Convert it into BAM, sort it and index it.
 $SAMTOOLS_HOME/samtools 
 ```
 
-Run the commands to ``sort`` and ``index`` an alignment and generate some statistics using ``flagstat`` and ``idxstats``. Save the output files so you can come back to them later.
+Run the commands ``view``, ``sort`` and ``index``. Generate some statistics using ``flagstat`` and ``idxstats``. Save the output files so you can come back to them later.
 
 ## [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
 
