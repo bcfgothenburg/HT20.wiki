@@ -58,7 +58,7 @@ Use ``--before-report-file`` with the original ``AS_2.table`` and ``--after-repo
 _Note: since this program uses R, it may be that some libraries are missing. If this is the case, at the prompt, type ``R`` and install the following libraries: <br><br>
  install.packages("gsalib")<br>
  install.packages("gplots")<br><br>
-once installed, type ``quit`` to leave ``R``_
+once installed, type ``quit()`` to leave ``R``_
 
 >Q. Did the BQSR help? Have a look at the ``pdf`` files generated
 
