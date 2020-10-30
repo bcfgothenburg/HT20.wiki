@@ -6,12 +6,12 @@ Now we need to annotate our variants in terms of genomic context, aminoacid chan
 
 ## Variant annotation (Annovar)
 
-[ANNOVAR](http://annovar.openbioinformatics.org/en/latest/) is a tool that annotates genetic variants. The overall procedure is to create an input file from the VCF file. Use ``$convert2annovar`` using ``-format vcf4`` as a required flag.
+[ANNOVAR](http://annovar.openbioinformatics.org/en/latest/) is a tool that annotates genetic variants. The overall procedure is to create an input file from the VCF file. Use ``$ANNOVAR_HOME/convert2annovar`` using ``-format vcf4`` as a required flag.
 
 Then we annotate the positions with the use of several databases. This is a tricky command line so use:
 
 ```
-$table_annovar.pl <your_variant_file> $humandb \
+$table_annovar.pl <your_variant_file> $ANNOVAR_HOME/humandb \
    -buildver hg19 \
    -protocol dbsnp_137_chr11_gatk,refGene,ljb2_all,1000g2012apr_all,clinvar_20200316 \
    -operation f,g,f,f,f \
