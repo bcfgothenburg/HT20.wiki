@@ -39,7 +39,7 @@ We have the ``--input``, which is our resulting ``BAM`` file after marking the d
 The ``--known-sites`` are known SNPs, regions that will be masked out to avoid counting real variants as errors. ``$dbsnp_138`` is a ``VCF`` file containing all SNPs from dbSNP (version 138). To speed up the processing time, generate a file containing only SNPs from ``chr11``, keeping the header of the VCF file. Once you have the file, index it using ``$GATK_HOME/gatk IndexFeatureFile``.
 
 
-Now let's correct the scores of the sample by running ``$GATK_HOME/gatk BaseRecalibrator``, name your output ``AS_2.bwa.sort.fix.mkdup.recal.bam``.:
+Now let's correct the scores of the sample by running ``$GATK_HOME/gatk ApplyBQSR``, name your output ``AS_2.bwa.sort.fix.mkdup.recal.bam``.:
 
 ```
 $GATK_HOME/gatk ApplyBQSR -h
