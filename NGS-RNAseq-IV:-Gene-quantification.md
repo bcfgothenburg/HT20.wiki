@@ -6,7 +6,7 @@ _Course: HT20 Analysis of next generation sequencing data (SC00204)_
 The next step is to count the amount of reads aligned towards the genes in the reference genome so we can assess gene expression. 
 There are multiple tools to extract the gene counts, here we will be using [featureCounts](http://subread.sourceforge.net/), one program from the ``Subread`` package which comprises a suite of software programs for processing next-gen sequencing read data.
 
-Run ``$SUBREADFC_HOME/featureCounts`` on your ``bam`` files. Use ``Homo_sapiens.GRCh38.90.chr21.gtf`` as the reference ``gtf`` file, which contains the feature (exon/genes) coordinates in the reference genome. Save the results in your ``Counts`` directory and go to that location.
+Run ``$SUBREADFC_HOME/featureCounts`` on your ``bam`` files. Use ``Homo_sapiens.GRCh38.90.chr21.gtf`` as the reference ``gtf`` file, which contains the feature (exon/genes) coordinates in the reference genome. Dont forget to set the flags for paired-end data and for unstranded data. Save the results in your ``Counts`` directory and go to that location.
 
 Familiarize yourself with the ``*.count`` output files and answer the following:
 
