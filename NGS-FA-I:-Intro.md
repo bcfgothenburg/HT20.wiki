@@ -72,7 +72,7 @@ Now let's load the data.
 Here we are using the ``read.table()`` function to read the data, where the first row has the gene names and the first column the different statistics from the DE analysis.
 
 ```r
-res <- read.table("VL_vs_Ctrl_deseq.txt", header=TRUE, row.names=1)
+res <- read.table("VL_vs_Ctrl_DE.txt", header=TRUE, row.names=1)
 head(res)
 ```
 >Q. Which type of identifier has been used to annotate our genes?
