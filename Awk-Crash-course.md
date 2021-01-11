@@ -1,8 +1,8 @@
-#Aim
+# Aim
 
 The aim with this exercise is to learn how to use awk for table visualization and simple calculations. 
 
-#The data
+# The data
 
 The data used in this task are counts from a Drosophila melanogaster (the fruitfly), obtained using RNA-seq. It consists of 6 columns  
 
