@@ -221,5 +221,6 @@ Total geneCount on chr2R is: n reads
 
 Hint, you can add multiple condition using the character &&. If you find it easier you can also ofcourse pipe the command. 
 
+_Developed by Sanna Abrahamsson, 2021._
 
 
