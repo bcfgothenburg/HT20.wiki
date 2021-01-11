@@ -26,8 +26,6 @@ chr2L   12582402        12583550        +       CR44595 0
 chr2L   15727581        15729156        -       CycE    1090
 ```
 
-# Awk crash course
-
 Awk is a tool and a programming language within unix. Awk was deveoped by Alfred Aho, Peter Weinbergeer and Brian Kerninghan, thereby its name. It was developed to simplify data manipulation. 
 
 ## Basics
