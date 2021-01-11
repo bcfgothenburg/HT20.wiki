@@ -178,7 +178,7 @@ awk 'NR==FNR{SUM+=$6; next} {print $5"\t"$6/SUM*1000000}' Fly_B.counts Fly_B.cou
 
 ```
 
->Q. **It is always important to check the result. Let's look at the file that you created using awk, is the column sum what you expected?**
+>Q1. **It is always important to check the result. Let's look at the file that you created using awk, is the column sum what you expected?**
 
 ## Conditional selection
 
@@ -213,7 +213,7 @@ chr2L   2488197 2490678 -   Slh 30
 ```
 
 
->Q. **Lets try out everything you learnt in a final task. Try calculate the sum of counts on chr2R using only genes with atleast 10 reads into account using only awk.  Add a string so the final output looks like the example below** 
+>Q2. **Lets try out everything you learnt in a final task. Try calculate the sum of counts on chr2R using only genes with atleast 10 reads into account using only awk.  Add a string so the final output looks like the example below** 
 
 ```
 Total geneCount on chr2R is: n reads
