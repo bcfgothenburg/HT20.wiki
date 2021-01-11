@@ -32,6 +32,8 @@ Awk is a tool and a programming language within unix. Awk was deveoped by Alfred
 
 # Awk crash course
 
+## Basics
+
 Start by looking at the first column in the file Fly_B.counts. 
 Column number in awk is written as $n, meaning first column is called using $1.  
 As there are many rows in this table pipe it to head.  
@@ -222,7 +224,6 @@ Total geneCount on chr2R is: n reads
 ```
 
 Hint, you can add multiple condition using the character &&. If you find it easier you can also ofcourse pipe the command. 
-## Basics
 
 
 
