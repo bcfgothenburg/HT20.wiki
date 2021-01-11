@@ -170,7 +170,7 @@ The issue with the code snippet above is that the sum is printed each time awk l
 awk '{SUM+=$6} END {print "Sum of counts:\t"SUM}' Fly_B.counts
 ```
 
-A way of normalizing data is to divide each gene count with the sum of gene counts for the same sample. With this calculating we are taking care of differences in sequencing depth. This will result in a fraction of that gene beeing expressed compared to the rest of the genes, The sum of these genes will be 1. As these numbers generally are very low one way to handle them is to multiple fraction values with 1 000 000, this will ofcourse result of a sum to 1 000 000 instead of only one. Lets try this normalisation method using awk. 
+A way of normalizing data is to divide each gene count with the sum of gene counts for the same sample. With this calculating we are taking care of differences in sequencing depth. This will result in a fraction of that gene beeing expressed compared to the rest of the genes, The sum of these genes will be 1. As these numbers generally are very low one way to handle them is to multiply fraction values with 1 000 000. Lets try this normalisation method using awk. 
 
 First we need to explain _NR_ and _FNR_, _NR_ stands for number of records being processed or put it simple the line numner. _FNR_ is the number of recorde relative to the current input file. As in this case it is the same file we just say when the line number of the first input file is the same as the second sum up column 6. When awk is done looping the first file the _NR_ will still increment but _FNR_ will reset. The _next variable_ means that when we are not reaching the rule for executing the record we are leaving the record. This means that we leave the first part summing up column 6 when we are done looping through file 6 and with the next file (the same file read a second time) we use the new _sum variable_ of column 6 to divide each gene count in column 6 with this sum. Finally we also redirect the standard output to a file called Fly_B_Normalized.counts
 
@@ -180,8 +180,7 @@ awk 'NR==FNR{SUM+=$6; next} {print $5"\t"$6/SUM*1000000}' Fly_B.counts Fly_B.cou
 
 ```
 
-
-
+>Q. **It is always important to check the result. Let's look at the file that you created using awk, is the column sum what you expected?**
 
 ## Conditional selection
 
@@ -216,7 +215,7 @@ chr2L   2488197 2490678 -   Slh 30
 ```
 
 
->Q. Lets try out everything you learnt in a final task. Try calculate the sum of counts on chr2R using only genes with atleast 10 reads into account using only awk.  Add a string so the final output looks like, 
+>Q. **Lets try out everything you learnt in a final task. Try calculate the sum of counts on chr2R using only genes with atleast 10 reads into account using only awk.  Add a string so the final output looks like the example below** 
 
 ```
 Total geneCount on chr2R is: n reads
